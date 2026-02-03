@@ -10,7 +10,7 @@ namespace BulletHellProject.Patterns
     {
         private float _timer;
         private int _parityChecker = 0;
-        private int _bulletsPerWave = 8;
+        private int _bulletsPerWave = 16;
 
         /// <summary>
         /// We fire waves of big ball rotating clockwise or anti clockwise depending on parity checker
