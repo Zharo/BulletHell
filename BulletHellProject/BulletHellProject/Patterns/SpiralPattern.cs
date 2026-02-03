@@ -1,0 +1,76 @@
+﻿using BulletHellProject.Behaviors;
+using BulletHellProject.Bullets;
+using BulletHellProject.Emitters;
+using Microsoft.Xna.Framework;
+using System;
+using System.Collections.Generic;
+using System.Text;
+using System.Threading;
+
+namespace BulletHellProject.Patterns
+{
+    internal class SpiralPattern : IBulletPattern
+    {
+        private float _timer;
+
+        private float _backwardsTimer;
+
+        private float _backwardsStartAngle;
+
+        private int _parityChecker;
+
+        private string[] _colors;
+
+        private float _angularSpeed;
+
+        private float _angle;
+
+        public SpiralPattern() 
+        {
+            _timer = 0.0f;
+            _backwardsTimer = 2.5f;
+            _angularSpeed = (float)Math.PI;
+            _backwardsStartAngle = 0.0f;
+            _parityChecker = 0;
+            _colors = new string[7] { "red", "orange", "yellow", "green", "lightblue", "darkblue", "pink"};
+            _angle = _backwardsStartAngle + (_timer * _angularSpeed);
+        }
+
+        public void Fire(Emitter emitter)
+        {
+            // Angle towards which the bullet will be thrown
+            _angle = _backwardsStartAngle + (_timer * _angularSpeed);
+
+            emitter.SpawnBullet(emitter.Position, _angle, "ball", _colors[_parityChecker], new SlowThenAccelerateBehavior());
+
+            // We shoot a bullet on the opposite side aswell (more BULLETS)
+            emitter.SpawnBullet(emitter.Position, _angle + (float)Math.PI, "ball", _colors[(_parityChecker + 3) % 7], new SlowThenAccelerateBehavior());
+
+            UpdateParityChecker();
+        }
+
+        public void UpdateParityChecker()
+        {
+            _parityChecker = (_parityChecker + 1) % 7;
+        }
+
+        public void Update(float dt)
+        {
+            _timer += dt;
+
+            if(_timer > _backwardsTimer)
+            {
+                if(_backwardsStartAngle == 0.0f)
+                {
+                    _backwardsStartAngle = _angle;
+                }
+                else
+                {
+                    _backwardsStartAngle = 0.0f;
+                }
+                _angularSpeed *= -1;
+                _timer = 0.0f;
+            }
+        }
+    }
+}
