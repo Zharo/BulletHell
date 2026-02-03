@@ -9,8 +9,6 @@ namespace BulletHellProject.Behaviors
     internal abstract class CircularBehavior : IMoveBehavior
     {
         protected int RotatingWay;
-        protected float Timer;
-        protected float RotationSpeed = (float)Math.PI/4;
         protected Vector2 InitialPosition;
         /// <summary>
         /// Here the bullet moves circularly
@@ -20,10 +18,14 @@ namespace BulletHellProject.Behaviors
         /// 
         public void Update(Bullet bullet, float dt)
         {
-            Timer += dt;
-            bullet.Angle += RotatingWay * RotationSpeed * dt;
-            Vector2 correctedPos = new Vector2(bullet.Speed * dt * (float)Math.Cos(bullet.Angle), bullet.Speed * dt * (float)Math.Sin(bullet.Angle));
-            bullet.Position = InitialPosition + correctedPos;
+            bullet.AngularSpeed = (float)Math.PI/2;
+
+            bullet.Angle += RotatingWay * bullet.AngularSpeed * dt;
+            bullet.Radius += bullet.RadialSpeed * dt;
+
+            float x = InitialPosition.X + bullet.Radius * (float)Math.Cos(bullet.Angle);
+            float y = InitialPosition.Y + bullet.Radius * (float)Math.Sin(bullet.Angle);
+            bullet.Position = new Vector2(x, y);       
         }
     }
 }

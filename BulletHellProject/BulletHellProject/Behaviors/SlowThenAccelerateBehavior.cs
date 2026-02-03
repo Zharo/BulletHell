@@ -1,4 +1,5 @@
 ﻿using BulletHellProject.Bullets;
+using Microsoft.Xna.Framework;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -13,19 +14,22 @@ namespace BulletHellProject.Behaviors
         {
             _timer += dt;
 
-            if ( bullet.Speed < 10.0f )
+            if ( bullet.RadialSpeed < 10.0f )
             {
                 _accelerationPhase = true;
             }
 
             if (_accelerationPhase)
             {
-                bullet.Speed += _timer;
+                bullet.RadialSpeed += _timer;
             }
             else
             {
-                bullet.Speed /= (1 + _timer * 0.005f);
+                bullet.RadialSpeed /= (1 + _timer * 0.005f);
             }
+            float x = bullet.Position.X + bullet.RadialSpeed * dt * (float)Math.Cos(bullet.Angle);
+            float y = bullet.Position.Y + bullet.RadialSpeed * dt * (float)Math.Sin(bullet.Angle);
+            bullet.Position = new Vector2(x, y);
         }
     }
 }

@@ -15,7 +15,6 @@ namespace BulletHellProject.Behaviors
         public LeftCircularBehavior(float rotationSpeed, Vector2 initialPosition) : base()
         {
             RotatingWay = -1;
-            RotationSpeed = rotationSpeed;
             InitialPosition = initialPosition;
         }
     }
