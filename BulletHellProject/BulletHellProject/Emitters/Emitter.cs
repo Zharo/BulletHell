@@ -28,7 +28,7 @@ namespace BulletHellProject.Emitters
 
         public Emitter(Vector2 position, BulletFactory bulletFactory) 
         {
-            _bulletPattern = new CircularWavesPattern();//new SpiralPattern();
+            _bulletPattern = new SpiralPattern();
             _timer = 0.0f;
             _interval = 0.1f;
             _bulletPool = new List<Bullet>();
@@ -38,7 +38,7 @@ namespace BulletHellProject.Emitters
 
         public Emitter(Vector2 position, BulletFactory bulletFactory, float fireRate)
         {
-            _bulletPattern = new CircularWavesPattern();//new SpiralPattern();
+            _bulletPattern = new SpiralPattern();
             _timer = 0.0f;
             _interval = 1/fireRate;
             _bulletPool = new List<Bullet>();

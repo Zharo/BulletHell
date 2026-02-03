@@ -14,12 +14,21 @@ namespace BulletHellProject.Bullets
     internal class Bullet
     {
         public Sprite Sprite {  get; set; }
+        public Sprite HaloSprite { get; set; }
         public Vector2 Position { get; set; }
+        public Vector2 HaloPosition { get; set; }
         public float Angle { get; set; } = 0.0f;
-        public float SpriteAngle { get; set; } = 0.0f; // We differentiate sprite angle with movement angle
-        public float Speed { get; set; } = 100.0f;
-        public Rectangle Hitbox { get; set; }
+        public float SpriteAngle { get; set; } = 0.0f;    // We differentiate sprite angle with movement angle
+        public float Radius { get; set; } = 0.0f;         // Distance from emitter (initially 0)
+        public float RadialSpeed { get; set; } = 100.0f;  
+        public float AngularSpeed { get; set; } = 0.0f;    
+        public float HaloSpeed { get; set; } = 1.0f;
+        public Rectangle Hitbox { get; set; }             
         public bool Active { get; set; } = true;
+        
+        private float _timer = 0.0f;                      // Bullets have an internal timer
+
+        private float _lifespan = 6.0f;
 
         public IMoveBehavior Behavior { get; set; }
 
@@ -61,6 +70,19 @@ namespace BulletHellProject.Bullets
             Behavior = behavior;
         }
 
+        public Bullet(Sprite sprite, string bulletType, string color, float posx, float posy, float angle, float angularSpeed, float spriteAngle, IMoveBehavior behavior)
+        {
+            Sprite = sprite;
+            Type = bulletType;
+            Color = color;
+            Position = new Vector2(posx, posy);
+            Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            Angle = angle;
+            AngularSpeed = angularSpeed;
+            SpriteAngle = spriteAngle;
+            Behavior = behavior;
+        }
+
         public bool IsOutOfBound()
         {
             return (Position.X > BulletHell.WindowsWidth || Position.X < 0 || Position.Y > BulletHell.WindowsHeight || Position.Y < 0);
@@ -71,8 +93,9 @@ namespace BulletHellProject.Bullets
         /// </summary>
         /// <param name="spriteBatch"></param>
         public void Draw(SpriteBatch spriteBatch)
-        {
+        {         
             Sprite.Draw(spriteBatch, Position, SpriteAngle);
+            HaloSprite.Draw(spriteBatch, HaloPosition, SpriteAngle, 0.5f);
         }
 
         /// <summary>
@@ -80,9 +103,17 @@ namespace BulletHellProject.Bullets
         /// </summary>
         public void Update(float dt)
         {
-            float newX = Position.X + Speed * dt * (float)Math.Cos(Angle);
-            float newY = Position.Y + Speed * dt * (float)Math.Sin(Angle);
-            Position = new Vector2(newX, newY);
+            _timer += dt;
+
+            if (_timer > _lifespan)
+            {
+                this.Active = false;
+            }
+            //HaloPosition = Position;
+            float dampingForce = -0.01f * HaloSpeed;
+            HaloSpeed +=  ((-0.1f*(HaloPosition.X-Position.X)) + dampingForce)*dt;
+            HaloPosition = new Vector2(Position.X + HaloSpeed * dt , Position.Y);
+
             Hitbox = new Rectangle((int)Position.X, (int)Position.Y, (int)Sprite.Width, (int)Sprite.Height);
 
             Behavior.Update(this, dt);

@@ -14,5 +14,6 @@
 		<region name="kunaipink" x="96" y="240" width="9" height="16"/>
 		<region name="bigballred" x="0" y="176" width="32" height="32"/>
 		<region name="bigballorange" x="32" y="176" width="32" height="32"/>
+		<region name="halogrey" x="128" y="16" width="32" height="32"/>
 	</regions>
 </root>

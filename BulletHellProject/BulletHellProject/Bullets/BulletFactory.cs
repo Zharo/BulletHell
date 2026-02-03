@@ -41,11 +41,15 @@ namespace BulletHellProject.Bullets
         public Bullet Create(string type, string color, Vector2 initPos, float angle, IMoveBehavior behavior)
         {
             Sprite bulletSprite = _textureAtlas.CreateSprite(type + color);
+
+            // Here we hardcode the halo sprite for tests, in the future we will manage it differently
+
             Bullet bullet = new Bullet();
 
             if (bulletSprite != null)
             {
                 bullet = new Bullet(bulletSprite, type, color, initPos.X, initPos.Y, angle, behavior);
+                bullet.HaloSprite = _textureAtlas.CreateSprite("halogrey"); // We create the Halo sprite with the bullet
             }
             else
             {

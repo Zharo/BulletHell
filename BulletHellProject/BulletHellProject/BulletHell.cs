@@ -49,7 +49,7 @@ namespace BulletHellProject
 
             // Anything depending on what is loaded in LoadContent should be done here, not before base.Initialize()
             _bulletFactory = new BulletFactory(_bulletAtlas);
-            _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, 0.5f);
+            _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, 10.0f);
         }
 
         protected override void LoadContent()
@@ -82,7 +82,7 @@ namespace BulletHellProject
             // Rendering sprites
 
             _spriteBatch.Begin();
-
+            
             _bulletEmitter.Draw(_spriteBatch);
 
             _spriteBatch.End();
