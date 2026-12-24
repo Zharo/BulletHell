@@ -11,7 +11,7 @@ namespace BulletHellProject.Graphics
         public TextureRegion Region { get; set; }
         public Color Color { get; set; } = Color.White;
         public float Rotation {get;set;} = 0.0f;
-        public Vector2 Scale { get; set; } = Vector2.One;
+        public Vector2 Scale { get; set; } = 0.5f * Vector2.One;
         public Vector2 Origin { get; set; } = Vector2.Zero;
         public SpriteEffects Effects { get; set; } = SpriteEffects.None;
         public float LayerDepth { get; set; } = 0.0f;
@@ -54,9 +54,34 @@ namespace BulletHellProject.Graphics
             Region.Draw(spriteBatch, position, Color, angle, Origin, Scale, Effects, LayerDepth);
         }
 
+        /// <summary>
+        /// Enable choosing color
+        /// </summary>
+        /// <param name="spriteBatch"></param>
+        /// <param name="position"></param>
+        /// <param name="angle"></param>
+        /// <param name="color"></param>
+        public void Draw(SpriteBatch spriteBatch, Vector2 position, float angle, Color color)
+        {
+            Region.Draw(spriteBatch, position, color, angle, Origin, Scale, Effects, LayerDepth);
+        }
+
         public void Draw(SpriteBatch spriteBatch, Vector2 position, float angle, float opacity)
         {
             Region.Draw(spriteBatch, position, Color*opacity, angle, Origin, Scale, Effects, LayerDepth);
+        }
+
+        /// <summary>
+        /// Enable choosing color
+        /// </summary>
+        /// <param name="spriteBatch"></param>
+        /// <param name="position"></param>
+        /// <param name="angle"></param>
+        /// <param name="opacity"></param>
+        /// <param name="color"></param>
+        public void Draw(SpriteBatch spriteBatch, Vector2 position, float angle, float opacity, Color color)
+        {
+            Region.Draw(spriteBatch, position, color * opacity, angle, Origin, Scale, Effects, LayerDepth);
         }
     }
 }

@@ -9,13 +9,14 @@ namespace BulletHellProject.Behaviors
     {
         public LeftCircularBehavior() : base() 
         {
-            RotatingWay = -1;
+            this.RotatingWay = -1;
         }
 
         public LeftCircularBehavior(float rotationSpeed, Vector2 initialPosition) : base()
         {
-            RotatingWay = -1;
-            InitialPosition = initialPosition;
+            this.RotatingWay = -1;
+            this.RotationSpeed = rotationSpeed;
+            this.InitialPosition = initialPosition;
         }
     }
 }

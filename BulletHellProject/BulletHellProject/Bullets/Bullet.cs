@@ -17,12 +17,14 @@ namespace BulletHellProject.Bullets
         public Sprite HaloSprite { get; set; }
         public Vector2 Position { get; set; }
         public Vector2 HaloPosition { get; set; }
+        public float RenderScale { get; set; } = 1.0f; // Adapt to draw smaller bullets
         public float Angle { get; set; } = 0.0f;
         public float SpriteAngle { get; set; } = 0.0f;    // We differentiate sprite angle with movement angle
         public float Radius { get; set; } = 0.0f;         // Distance from emitter (initially 0)
         public float RadialSpeed { get; set; } = 100.0f;  
-        public float AngularSpeed { get; set; } = 0.0f;    
-        public float HaloSpeed { get; set; } = 1.0f;
+        public float AngularSpeed { get; set; } = 0.0f;
+        public Vector2 Speed { get; set; } = Vector2.Zero; // The vectorial speed
+        public Vector2 HaloSpeed { get; set; } = Vector2.Zero;
         public Rectangle Hitbox { get; set; }             
         public bool Active { get; set; } = true;
         
@@ -34,54 +36,105 @@ namespace BulletHellProject.Bullets
 
         // Bullet regions in the sprite sheet xml have name patterns like <bullet_type><color>. These variables will determine the sprite used
         public string Type { get; set; }
-        public string Color { get; set; }
+        public Color CoreColor { get; set; } = Color.White;
+        public Color HaloColor { get; set; }
         public Bullet() { }
 
-        public Bullet(Sprite sprite, string bulletType, string color, float posx, float posy, float angle)
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle)
         {
-            Sprite = sprite;
-            Type = bulletType;
-            Color = color;
-            Position = new Vector2(posx, posy);
-            Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
-            Angle = angle;
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
         }
 
-        public Bullet(Sprite sprite, string bulletType, string color, float posx, float posy, float angle, IMoveBehavior behavior)
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, Color haloColor, float posx, float posy, float angle)
         {
-            Sprite = sprite;
-            Type = bulletType;
-            Color = color;
-            Position = new Vector2(posx, posy);
-            Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
-            Angle = angle;
-            Behavior = behavior;
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.HaloColor = haloColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
         }
 
-        public Bullet(Sprite sprite, string bulletType, string color, float posx, float posy, float angle, float spriteAngle, IMoveBehavior behavior)
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle, IMoveBehavior behavior)
         {
-            Sprite = sprite;
-            Type = bulletType;
-            Color = color;
-            Position = new Vector2(posx, posy);
-            Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
-            Angle = angle;
-            SpriteAngle = spriteAngle;
-            Behavior = behavior;
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.Behavior = behavior;
         }
 
-        public Bullet(Sprite sprite, string bulletType, string color, float posx, float posy, float angle, float angularSpeed, float spriteAngle, IMoveBehavior behavior)
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, Color haloColor, float posx, float posy, float angle, IMoveBehavior behavior)
         {
-            Sprite = sprite;
-            Type = bulletType;
-            Color = color;
-            Position = new Vector2(posx, posy);
-            Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
-            Angle = angle;
-            AngularSpeed = angularSpeed;
-            SpriteAngle = spriteAngle;
-            Behavior = behavior;
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.HaloColor = haloColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.Behavior = behavior;
         }
+
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle, float spriteAngle, IMoveBehavior behavior)
+        {
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.SpriteAngle = spriteAngle;
+            this.Behavior = behavior;
+        }
+
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, Color haloColor, float posx, float posy, float angle, float spriteAngle, IMoveBehavior behavior)
+        {
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.HaloColor = haloColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.SpriteAngle = spriteAngle;
+            this.Behavior = behavior;
+        }
+
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle, float angularSpeed, float spriteAngle, IMoveBehavior behavior)
+        {
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.AngularSpeed = angularSpeed;
+            this.SpriteAngle = spriteAngle;
+            this.Behavior = behavior;
+        }
+
+        /*
+        public Vector2 computeCartesianSpeed()
+        {
+            float r = (float)Math.Sqrt(Math.Pow(Position.X, 2) + Math.Pow(Position.Y, 2));
+            return new Vector2(RadialSpeed * (float)Math.Cos(Angle) - r * AngularSpeed * (float)Math.Sin(Angle), RadialSpeed * (float)Math.Sin(Angle) + r * AngularSpeed * (float)Math.Cos(Angle));
+        }*/
 
         public bool IsOutOfBound()
         {
@@ -89,13 +142,24 @@ namespace BulletHellProject.Bullets
         }
 
         /// <summary>
-        /// Used to redraw the bullet anytime
+        /// Used to draw the bullet coreanytime
         /// </summary>
         /// <param name="spriteBatch"></param>
-        public void Draw(SpriteBatch spriteBatch)
+        public void DrawCore(SpriteBatch spriteBatch)
         {         
-            Sprite.Draw(spriteBatch, Position, SpriteAngle);
-            HaloSprite.Draw(spriteBatch, HaloPosition, SpriteAngle, 0.5f);
+            Sprite.Draw(spriteBatch, this.Position, this.SpriteAngle, this.CoreColor);
+        }
+
+        /// <summary>
+        /// Used to redraw the bullet halo anytime
+        /// </summary>
+        /// <param name="spriteBatch"></param>
+        public void DrawHalo(SpriteBatch spriteBatch)
+        {
+            if (this.HaloSprite != null)
+            {
+                HaloSprite.Draw(spriteBatch, this.HaloPosition, this.SpriteAngle, 1f, this.HaloColor);
+            }
         }
 
         /// <summary>
@@ -105,18 +169,38 @@ namespace BulletHellProject.Bullets
         {
             _timer += dt;
 
+            // Check if the bullet is expired
             if (_timer > _lifespan)
             {
                 this.Active = false;
             }
-            //HaloPosition = Position;
-            float dampingForce = -0.01f * HaloSpeed;
-            HaloSpeed +=  ((-0.1f*(HaloPosition.X-Position.X)) + dampingForce)*dt;
-            HaloPosition = new Vector2(Position.X + HaloSpeed * dt , Position.Y);
 
+            // TODO
             Hitbox = new Rectangle((int)Position.X, (int)Position.Y, (int)Sprite.Width, (int)Sprite.Height);
 
+            // The MoveBehavior updates the bullet coordinates itself
             Behavior.Update(this, dt);
+
+            // The halo (if any) follows the position of the bullet
+            this.UpdateHalo(dt);
+        }
+
+        /// <summary>
+        /// The halo behaves as a spring
+        /// </summary>
+        /// <param name="dt"></param>
+        public void UpdateHalo(float dt)
+        {
+            float k = 150.00f;
+            float m = 0.05f;
+            float alpha = 0.175f;
+
+            Vector2 springForce = -k * (this.HaloPosition - this.Position);
+            Vector2 frictionForce = -alpha * this.HaloSpeed;
+            Vector2 acceleration = springForce + frictionForce / m;
+
+            this.HaloSpeed += acceleration * dt;
+            this.HaloPosition += this.HaloSpeed * dt;
         }
     }
 }

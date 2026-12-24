@@ -4,10 +4,16 @@
   <Platform>DesktopGL</Platform>
   <Config />
   <SourceFiles>
-    <File>C:/Users/Anwender/Documents/ReposGit/bullethell/BulletHellProject/BulletHellProject/Content/images/bulletSpritesheet.png</File>
-    <File>C:/Users/Anwender/Documents/ReposGit/bullethell/BulletHellProject/BulletHellProject/Content/images/logo.png</File>
+    <File>C:/Users/Anwender/Documents/Projets Git/BulletHell/BulletHellProject/BulletHellProject/Content/images/bulletSpritesheet.png</File>
+    <File>C:/Users/Anwender/Documents/Projets Git/BulletHell/BulletHellProject/BulletHellProject/Content/images/logo.png</File>
+    <File>C:/Users/Anwender/Documents/Projets Git/BulletHell/BulletHellProject/BulletHellProject/Content/images/logoTest.png</File>
+    <File>C:/Users/Anwender/Documents/Projets Git/BulletHell/BulletHellProject/BulletHellProject/Content/images/logoTestBlur.png</File>
+    <File>C:/Users/Anwender/Documents/Projets Git/BulletHell/BulletHellProject/BulletHellProject/Content/images/testSpriteSheet.jpg</File>
   </SourceFiles>
   <DestFiles>
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
+    <File xsi:nil="true" />
     <File xsi:nil="true" />
     <File xsi:nil="true" />
   </DestFiles>

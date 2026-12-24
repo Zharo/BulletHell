@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<texture>images/testSpriteSheet</texture>
+	<regions>
+		<region name="ball" x="0" y="0" width="128" height="128"/>
+		<region name="bigball" x="128" y="128" width="128" height="128"/>
+		<region name="bighalo" x="512" y="128" width="128" height="128"/>
+		<region name="halo" x="896" y="256" width="128" height="128"/>
+		<region name="kunai" x="768" y="512" width="128" height="128"/>
+	</regions>
+</root>

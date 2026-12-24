@@ -54,9 +54,15 @@ namespace BulletHellProject.Emitters
         /// <param name="type"></param>
         /// <param name="color"></param>
         /// <param name="behavior"></param>
-        public void SpawnBullet(Vector2 position, float angle, string type, string color, IMoveBehavior behavior)
+        public void SpawnBullet(Vector2 position, float angle, string type, Color coreColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, color, position, angle, behavior);
+            Bullet bullet = _bulletFactory.Create(type, coreColor, position, angle, behavior);
+            _bulletPool.Add(bullet);
+        }
+
+        public void SpawnBullet(Vector2 position, float angle, string type, Color coreColor, Color haloColor, IMoveBehavior behavior)
+        {
+            Bullet bullet = _bulletFactory.Create(type, coreColor, haloColor, position, angle, behavior);
             _bulletPool.Add(bullet);
         }
 
@@ -69,9 +75,15 @@ namespace BulletHellProject.Emitters
         /// <param name="type"></param>
         /// <param name="color"></param>
         /// <param name="behavior"></param>
-        public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, string color, IMoveBehavior behavior)
+        public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, Color coreColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, color, position, angle, spriteAngle, behavior);
+            Bullet bullet = _bulletFactory.Create(type, coreColor, position, angle, spriteAngle, behavior);
+            _bulletPool.Add(bullet);
+        }
+
+        public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, Color coreColor, Color haloColor, IMoveBehavior behavior)
+        {
+            Bullet bullet = _bulletFactory.Create(type, coreColor, haloColor, position, angle, spriteAngle, behavior);
             _bulletPool.Add(bullet);
         }
 
@@ -110,11 +122,27 @@ namespace BulletHellProject.Emitters
             }
         }
 
-        public void Draw(SpriteBatch spriteBatch)
+        /// <summary>
+        /// Draws the core of the bullet
+        /// </summary>
+        /// <param name="spriteBatch"></param>
+        public void DrawCore(SpriteBatch spriteBatch)
         {
             foreach (Bullet bullet in _bulletPool)
             {
-                bullet.Draw(spriteBatch);
+                bullet.DrawCore(spriteBatch);
+            }
+        }
+
+        /// <summary>
+        /// Draws the halo of the bullet
+        /// </summary>
+        /// <param name="spriteBatch"></param>
+        public void DrawHalo(SpriteBatch spriteBatch)
+        {
+            foreach (Bullet bullet in _bulletPool)
+            {
+                bullet.DrawHalo(spriteBatch);
             }
         }
     }

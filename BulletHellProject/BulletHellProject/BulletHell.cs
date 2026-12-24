@@ -6,6 +6,7 @@ using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
 using System.Collections.Generic;
 using System.Diagnostics.Metrics;
+using System.IO.Pipelines;
 using System.Security.Permissions;
 using System.Security.Principal;
 
@@ -20,6 +21,17 @@ namespace BulletHellProject
 
         private BulletFactory _bulletFactory;
         private Emitter _bulletEmitter;
+
+        private Texture2D _background;
+        private Texture2D _lightGradient;
+        private Texture2D _pixel;
+        private RenderTarget2D _lightMask;
+
+        private Vector2 _lightPos;
+
+        Texture2D titre;
+        Texture2D blur;
+        Color brillance;
 
         // Constants
         public const int WindowsHeight = 800;
@@ -58,7 +70,19 @@ namespace BulletHellProject
 
             // TODO: use this.Content to load your game content here
 
-            _bulletAtlas = TextureAtlas.FromXmlFile(Content, "images/SpriteSheetRegions.xml");            
+            _bulletAtlas = TextureAtlas.FromXmlFile(Content, "images/TestSpriteSheetRegions.xml");
+
+            titre = Content.Load<Texture2D>("images/logoTest");
+
+            brillance = Color.Cyan;
+
+            // Background
+            _pixel = new Texture2D(GraphicsDevice, 1, 1);
+            _pixel.SetData(new[] { Color.White });
+
+            _lightGradient = Content.Load<Texture2D>("images/logoTestBlur");
+
+            _lightMask = new RenderTarget2D(GraphicsDevice, WindowsWidth, WindowsHeight);
         }
 
         protected override void Update(GameTime gameTime)
@@ -66,30 +90,71 @@ namespace BulletHellProject
             if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || Keyboard.GetState().IsKeyDown(Keys.Escape))
                 Exit();
 
-            // TODO: Add your update logic here
+            // Update logic
             _bulletEmitter.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
+
+            var mouse = Microsoft.Xna.Framework.Input.Mouse.GetState();
+            _lightPos = new Vector2(mouse.X, mouse.Y);
 
             base.Update(gameTime);
         }
 
+        public static readonly BlendState MultiplicativeBlend = new BlendState
+        {
+            ColorSourceBlend = Blend.DestinationColor,
+            ColorDestinationBlend = Blend.Zero,
+        };
+
         // This method is called 60 times/s
         protected override void Draw(GameTime gameTime)
         {
-            GraphicsDevice.Clear(Color.White);
 
-            // BEGINNING OF RENDERING
+
+            GraphicsDevice.SetRenderTarget(_lightMask);
+
+            GraphicsDevice.Clear(Color.Black*0.2f);
 
             // Rendering sprites
 
-            _spriteBatch.Begin();
-            
-            _bulletEmitter.Draw(_spriteBatch);
+            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive);
+
+            _bulletEmitter.DrawHalo(_spriteBatch);
 
             _spriteBatch.End();
 
-            // END OF RENDERING
+            GraphicsDevice.SetRenderTarget(null);
+
+            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive);//, transformMatrix: Matrix.CreateTranslation(new Vector3(-WindowsWidth/2, -WindowsHeight/2, 0))*Matrix.CreateScale(2.0f)*Matrix.CreateTranslation(WindowsWidth/2, WindowsHeight/2, 0));          
+
+            _spriteBatch.Draw(_lightMask, Vector2.Zero, Color.White);
+
+            _bulletEmitter.DrawCore(_spriteBatch);
+
+            _spriteBatch.End();
+
 
             base.Draw(gameTime);
+        }
+
+        private Texture2D CreateCircleTexture(int radius)
+        {
+            int diameter = radius * 2;
+            Texture2D texture = new Texture2D(GraphicsDevice, diameter, diameter);
+            Color[] data = new Color[diameter * diameter];
+
+            for (int x = 0; x < diameter; x++)
+            {
+                for (int y = 0; y < diameter; y++)
+                {
+                    Vector2 position = new Vector2(x - radius, y - radius);
+                    float distance = position.Length();
+                    // Calcul de l'atténuation (1.0 au centre, 0.0 au bord)
+                    float alpha = MathHelper.Clamp(1.0f - (distance / radius), 0, 1);
+                    data[x + y * diameter] = Color.White * (alpha * alpha); // Alpha au carré pour un dégradé plus doux
+                }
+            }
+            texture.SetData(data);
+            return texture;
         }
     }
 }

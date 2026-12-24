@@ -2,6 +2,7 @@
 <root>
 	<texture>images/bulletSpritesheet</texture>
 	<regions>
+		<region name="halo" x="128" y="0" width="26" height="26"/>
 		<region name="ballred" x="0" y="16" width="16" height="16"/>
 		<region name="ballorange" x="16" y="16" width="16" height="16"/>
 		<region name="ballyellow" x="32" y="16" width="16" height="16"/>
@@ -9,11 +10,17 @@
 		<region name="balllightblue" x="64" y="16" width="16" height="16"/>
 		<region name="balldarkblue" x="80" y="16" width="16" height="16"/>
 		<region name="ballpink" x="96" y="16" width="16" height="16"/>
-		<region name="ballgrey" x="112" y="16" width="16" height="16"/>
+		<region name="ball" x="112" y="16" width="16" height="16"/>		
 		<region name="kunaidarkblue" x="80" y="240" width="9" height="16"/>
 		<region name="kunaipink" x="96" y="240" width="9" height="16"/>
 		<region name="bigballred" x="0" y="176" width="32" height="32"/>
 		<region name="bigballorange" x="32" y="176" width="32" height="32"/>
-		<region name="halogrey" x="128" y="16" width="32" height="32"/>
+		<region name="halored" x="0" y="32" width="16" height="16"/>
+		<region name="haloorange" x="16" y="32" width="16" height="16"/>
+		<region name="haloyellow" x="32" y="32" width="16" height="16"/>
+		<region name="halogreen" x="48" y="32" width="16" height="16"/>
+		<region name="halolightblue" x="64" y="32" width="16" height="16"/>
+		<region name="halodarkblue" x="80" y="32" width="16" height="16"/>
+		<region name="halopink" x="96" y="32" width="16" height="16"/>
 	</regions>
 </root>

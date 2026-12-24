@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "ThHoc4/wmf0=",
+  "dgSpecHash": "sK3mpxj/BkU=",
   "success": true,
-  "projectFilePath": "C:\\Users\\Anwender\\Documents\\ReposGit\\bullethell\\BulletHellProject\\BulletHellProject\\BulletHellProject.csproj",
+  "projectFilePath": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\BulletHellProject.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\Anwender\\.nuget\\packages\\monogame.content.builder.task\\3.8.4.1\\monogame.content.builder.task.3.8.4.1.nupkg.sha512",
     "C:\\Users\\Anwender\\.nuget\\packages\\monogame.framework.desktopgl\\3.8.4.1\\monogame.framework.desktopgl.3.8.4.1.nupkg.sha512",

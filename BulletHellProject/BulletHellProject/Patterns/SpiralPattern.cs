@@ -19,7 +19,7 @@ namespace BulletHellProject.Patterns
 
         private int _parityChecker;
 
-        private string[] _colors;
+        private Color[] _colors;
 
         private float _angularSpeed;
 
@@ -32,7 +32,7 @@ namespace BulletHellProject.Patterns
             _angularSpeed = (float)Math.PI;
             _backwardsStartAngle = 0.0f;
             _parityChecker = 0;
-            _colors = new string[7] { "red", "orange", "yellow", "green", "lightblue", "darkblue", "pink"};
+            _colors = new Color[7] { Color.Red, Color.Orange, Color.Yellow, Color.Green, Color.LightBlue, Color.DarkBlue, Color.Pink};
             _angle = _backwardsStartAngle + (_timer * _angularSpeed);
         }
 
@@ -41,10 +41,10 @@ namespace BulletHellProject.Patterns
             // Angle towards which the bullet will be thrown
             _angle = _backwardsStartAngle + (_timer * _angularSpeed);
 
-            emitter.SpawnBullet(emitter.Position, _angle, "ball", _colors[_parityChecker], new SlowThenAccelerateBehavior());
+            emitter.SpawnBullet(emitter.Position, _angle, "ball", Color.White, _colors[_parityChecker], new SlowThenAccelerateBehavior());
 
             // We shoot a bullet on the opposite side aswell (more BULLETS)
-            emitter.SpawnBullet(emitter.Position, _angle + (float)Math.PI, "ball", _colors[(_parityChecker + 3) % 7], new SlowThenAccelerateBehavior());
+            emitter.SpawnBullet(emitter.Position, _angle + (float)Math.PI, "ball", Color.White, _colors[(_parityChecker + 3) % 7], new SlowThenAccelerateBehavior());
 
             UpdateParityChecker();
         }

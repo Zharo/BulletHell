@@ -1,5 +1,6 @@
 ﻿using BulletHellProject.Behaviors;
 using BulletHellProject.Emitters;
+using Microsoft.Xna.Framework;
 using System;
 using System.Collections.Generic;
 using System.Text;
@@ -19,7 +20,7 @@ namespace BulletHellProject.Patterns
         {          
             for(int i = 0; i < _bulletsPerWave; i++)
             {
-                emitter.SpawnBullet(emitter.Position, (float)(2 * Math.PI / _bulletsPerWave)*i + (float)(Math.PI / _bulletsPerWave)*_parityChecker, (float)(2 * Math.PI / _bulletsPerWave) * i + (float)(Math.PI / _bulletsPerWave) * _parityChecker + (float)Math.PI/2, _parityChecker == 0 ? "ball" : "kunai", _parityChecker == 0 ? "pink" : "darkblue", new SlowThenVanishBehavior());
+                emitter.SpawnBullet(emitter.Position, (float)(2 * Math.PI / _bulletsPerWave)*i + (float)(Math.PI / _bulletsPerWave)*_parityChecker, (float)(2 * Math.PI / _bulletsPerWave) * i + (float)(Math.PI / _bulletsPerWave) - (float)(Math.PI/4) * _parityChecker + (float)Math.PI/2, _parityChecker == 0 ? "ball" : "kunai", _parityChecker == 0 ? Color.Pink : Color.DarkBlue, new SlowThenVanishBehavior());
             }
             UpdateParityChecker();
         }
