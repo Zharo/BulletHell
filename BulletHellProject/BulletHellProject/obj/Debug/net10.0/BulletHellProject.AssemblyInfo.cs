@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("BulletHellProject")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f4e6323b063393c80d22e87dfb532017eaac1751")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b7bc30fcb9cb201b39751dde4a98c0866f35027f")]
 [assembly: System.Reflection.AssemblyProductAttribute("BulletHellProject")]
 [assembly: System.Reflection.AssemblyTitleAttribute("BulletHellProject")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

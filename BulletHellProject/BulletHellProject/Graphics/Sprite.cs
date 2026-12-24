@@ -83,5 +83,10 @@ namespace BulletHellProject.Graphics
         {
             Region.Draw(spriteBatch, position, color * opacity, angle, Origin, Scale, Effects, LayerDepth);
         }
+
+        public void Draw(SpriteBatch spriteBatch, Vector2 position, float angle, float opacity, Color color, float scale)
+        {
+            Region.Draw(spriteBatch, position, color * opacity, angle, Origin, scale * this.Scale, Effects, LayerDepth);
+        }
     }
 }

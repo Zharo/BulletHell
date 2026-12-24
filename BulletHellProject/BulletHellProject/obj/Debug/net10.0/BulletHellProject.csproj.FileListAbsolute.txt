@@ -73,7 +73,6 @@ C:\Users\Anwender\Documents\ReposGit\bullethell\BulletHellProject\BulletHellProj
 C:\Users\Anwender\Documents\ReposGit\bullethell\BulletHellProject\BulletHellProject\obj\Debug\net10.0\ref\BulletHellProject.dll
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\SpriteSheetRegions.xml
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\bulletSpritesheet.xnb
-C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\logo.xnb
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\BulletHellProject.exe
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\BulletHellProject.deps.json
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\BulletHellProject.runtimeconfig.json
@@ -108,7 +107,8 @@ C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellP
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\obj\Debug\net10.0\BulletHellProject.pdb
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\obj\Debug\net10.0\BulletHellProject.genruntimeconfig.cache
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\obj\Debug\net10.0\ref\BulletHellProject.dll
-C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\logoTest.xnb
-C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\logoTestBlur.xnb
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\testSpriteSheet.xnb
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\TestSpriteSheetRegions.xml
+C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\laserSpriteSheet.jpg
+C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\laserSpriteSheet.xnb
+C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\LaserSpriteSheetRegions.xml

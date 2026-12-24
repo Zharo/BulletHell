@@ -25,7 +25,7 @@
 /processorParam:TextureFormat=Color
 /build:images/bulletSpritesheet.png
 
-#begin images/logo.png
+#begin images/laserSpriteSheet.jpg
 /importer:TextureImporter
 /processor:TextureProcessor
 /processorParam:ColorKeyColor=255,0,255,255
@@ -35,31 +35,10 @@
 /processorParam:ResizeToPowerOfTwo=False
 /processorParam:MakeSquare=False
 /processorParam:TextureFormat=Color
-/build:images/logo.png
+/build:images/laserSpriteSheet.jpg
 
-#begin images/logoTest.png
-/importer:TextureImporter
-/processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
-/build:images/logoTest.png
-
-#begin images/logoTestBlur.png
-/importer:TextureImporter
-/processor:TextureProcessor
-/processorParam:ColorKeyColor=255,0,255,255
-/processorParam:ColorKeyEnabled=True
-/processorParam:GenerateMipmaps=False
-/processorParam:PremultiplyAlpha=True
-/processorParam:ResizeToPowerOfTwo=False
-/processorParam:MakeSquare=False
-/processorParam:TextureFormat=Color
-/build:images/logoTestBlur.png
+#begin images/LaserSpriteSheetRegions.xml
+/copy:images/LaserSpriteSheetRegions.xml
 
 #begin images/SpriteSheetRegions.xml
 /copy:images/SpriteSheetRegions.xml

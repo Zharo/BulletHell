@@ -1,6 +1,7 @@
 ﻿using BulletHellProject.Bullets;
 using BulletHellProject.Emitters;
 using BulletHellProject.Graphics;
+using BulletHellProject.Lasers;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
@@ -17,21 +18,14 @@ namespace BulletHellProject
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
 
-        private TextureAtlas _bulletAtlas;
+        private TextureAtlas _bulletAtlas, _laserAtlas;
 
         private BulletFactory _bulletFactory;
         private Emitter _bulletEmitter;
 
-        private Texture2D _background;
-        private Texture2D _lightGradient;
-        private Texture2D _pixel;
+        private Laser _testLaser;
+
         private RenderTarget2D _lightMask;
-
-        private Vector2 _lightPos;
-
-        Texture2D titre;
-        Texture2D blur;
-        Color brillance;
 
         // Constants
         public const int WindowsHeight = 800;
@@ -55,33 +49,24 @@ namespace BulletHellProject
 
         protected override void Initialize()
         {
-            // TODO: Add your initialization logic here
+            // TODO: Add initialization logic here
 
             base.Initialize();
 
             // Anything depending on what is loaded in LoadContent should be done here, not before base.Initialize()
             _bulletFactory = new BulletFactory(_bulletAtlas);
             _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, 10.0f);
+            _testLaser = new Laser(_laserAtlas);
         }
 
         protected override void LoadContent()
         {
             _spriteBatch = new SpriteBatch(GraphicsDevice);
 
-            // TODO: use this.Content to load your game content here
+            // TODO: use this.Content to load game content here
 
             _bulletAtlas = TextureAtlas.FromXmlFile(Content, "images/TestSpriteSheetRegions.xml");
-
-            titre = Content.Load<Texture2D>("images/logoTest");
-
-            brillance = Color.Cyan;
-
-            // Background
-            _pixel = new Texture2D(GraphicsDevice, 1, 1);
-            _pixel.SetData(new[] { Color.White });
-
-            _lightGradient = Content.Load<Texture2D>("images/logoTestBlur");
-
+            _laserAtlas = TextureAtlas.FromXmlFile(Content, "images/LaserSpriteSheetRegions.xml");
             _lightMask = new RenderTarget2D(GraphicsDevice, WindowsWidth, WindowsHeight);
         }
 
@@ -92,9 +77,6 @@ namespace BulletHellProject
 
             // Update logic
             _bulletEmitter.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
-
-            var mouse = Microsoft.Xna.Framework.Input.Mouse.GetState();
-            _lightPos = new Vector2(mouse.X, mouse.Y);
 
             base.Update(gameTime);
         }
@@ -108,17 +90,17 @@ namespace BulletHellProject
         // This method is called 60 times/s
         protected override void Draw(GameTime gameTime)
         {
-
-
             GraphicsDevice.SetRenderTarget(_lightMask);
 
             GraphicsDevice.Clear(Color.Black*0.2f);
 
-            // Rendering sprites
+            // Rendering sprites         
 
             _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive);
 
-            _bulletEmitter.DrawHalo(_spriteBatch);
+            //_bulletEmitter.DrawHalo(_spriteBatch);
+
+            _testLaser.DrawHalo(_spriteBatch);
 
             _spriteBatch.End();
 
@@ -128,7 +110,9 @@ namespace BulletHellProject
 
             _spriteBatch.Draw(_lightMask, Vector2.Zero, Color.White);
 
-            _bulletEmitter.DrawCore(_spriteBatch);
+            _testLaser.DrawCore(_spriteBatch);
+
+            //_bulletEmitter.DrawCore(_spriteBatch);
 
             _spriteBatch.End();
 
