@@ -24,28 +24,28 @@
 		<region name="42" x="898" y="575" width="382" height="100"/>	-->
 
 		<!-- Ligne 0 : Trait de visée / charge fin pointillé (axe central Y_local = 151) -->
-		<region name="00" x="0" y="0" width="288" height="253"/>
-		<region name="01" x="288" y="0" width="288" height="253"/>
-		<region name="02" x="576" y="0" width="288" height="253"/>
+		<region name="00" x="0" y="0" width="80" height="242"/>
+		<region name="01" x="276" y="0" width="280" height="242"/>
+		<region name="02" x="686" y="0" width="178" height="242"/>
 
 		<!-- Ligne 1 : Faisceau lisse fin avec volutes (axe central Y_local = 111) -->
-		<region name="10" x="0" y="253" width="288" height="225"/>
-		<region name="11" x="288" y="253" width="288" height="225"/>
-		<region name="12" x="576" y="253" width="288" height="225"/>
+		<region name="10" x="0" y="246" width="288" height="210"/>
+		<region name="11" x="288" y="246" width="288" height="210"/>
+		<region name="12" x="576" y="246" width="288" height="210"/>
 
 		<!-- Ligne 2 : Faisceau épais intense (axe central Y_local = 109) -->
-		<region name="20" x="0" y="478" width="288" height="225"/>
-		<region name="21" x="288" y="478" width="288" height="225"/>
-		<region name="22" x="576" y="478" width="288" height="225"/>
+		<region name="20" x="0" y="467" width="90" height="222"/>
+		<region name="21" x="288" y="467" width="288" height="222"/>
+		<region name="22" x="726" y="467" width="138" height="222"/>
 
 		<!-- Ligne 3 : Rayon électrique / éclairs (axe central Y_local = 111) -->
-		<region name="30" x="0" y="703" width="288" height="224"/>
-		<region name="31" x="288" y="703" width="288" height="224"/>
-		<region name="32" x="576" y="703" width="288" height="224"/>
+		<region name="30" x="0" y="703" width="288" height="210"/>
+		<region name="31" x="288" y="703" width="288" height="210"/>
+		<region name="32" x="576" y="703" width="288" height="210"/>
 
 		<!-- Ligne 4 : Rayon crépitant à particules (axe central Y_local = 109) -->
-		<region name="40" x="0" y="927" width="288" height="225"/>
-		<region name="41" x="288" y="927" width="288" height="225"/>
-		<region name="42" x="576" y="927" width="288" height="225"/>
+		<region name="40" x="0" y="930" width="288" height="212"/>
+		<region name="41" x="288" y="930" width="288" height="212"/>
+		<region name="42" x="460" y="930" width="288" height="212"/>
 	</regions>
 </root>

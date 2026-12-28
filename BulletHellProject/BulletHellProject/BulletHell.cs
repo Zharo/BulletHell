@@ -5,6 +5,7 @@ using BulletHellProject.Lasers;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
+using System;
 using System.Collections.Generic;
 using System.Diagnostics.Metrics;
 using System.IO.Pipelines;
@@ -23,13 +24,13 @@ namespace BulletHellProject
         private BulletFactory _bulletFactory;
         private Emitter _bulletEmitter;
 
-        private Laser _testLaser;
+        private LaserFactory _laserFactory;
 
         private RenderTarget2D _lightMask;
 
         // Constants
-        public const int WindowsHeight = 800;
-        public const int WindowsWidth = 800;
+        public const int WindowsHeight = 1000;
+        public const int WindowsWidth = 1000;
 
         public BulletHell()
         {
@@ -55,8 +56,9 @@ namespace BulletHellProject
 
             // Anything depending on what is loaded in LoadContent should be done here, not before base.Initialize()
             _bulletFactory = new BulletFactory(_bulletAtlas);
-            _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, 10.0f);
-            _testLaser = new Laser(_laserAtlas);
+            _laserFactory = new LaserFactory(_laserAtlas);
+
+            _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, _laserFactory, 5.0f);
         }
 
         protected override void LoadContent()
@@ -96,11 +98,11 @@ namespace BulletHellProject
 
             // Rendering sprites         
 
-            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive);
+            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, samplerState: SamplerState.PointClamp);
 
-            //_bulletEmitter.DrawHalo(_spriteBatch);
+            _bulletEmitter.DrawHalo(_spriteBatch);
 
-            _testLaser.DrawHalo(_spriteBatch);
+            _bulletEmitter.DrawLasers(_spriteBatch, (float)gameTime.TotalGameTime.TotalSeconds);
 
             _spriteBatch.End();
 
@@ -110,12 +112,9 @@ namespace BulletHellProject
 
             _spriteBatch.Draw(_lightMask, Vector2.Zero, Color.White);
 
-            _testLaser.DrawCore(_spriteBatch);
-
-            //_bulletEmitter.DrawCore(_spriteBatch);
+            _bulletEmitter.DrawCore(_spriteBatch);
 
             _spriteBatch.End();
-
 
             base.Draw(gameTime);
         }

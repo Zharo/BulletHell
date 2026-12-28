@@ -11,7 +11,7 @@ namespace BulletHellProject.Graphics
         public TextureRegion Region { get; set; }
         public Color Color { get; set; } = Color.White;
         public float Rotation {get;set;} = 0.0f;
-        public Vector2 Scale { get; set; } = 0.5f * Vector2.One;
+        public Vector2 Scale { get; set; } = Vector2.One;
         public Vector2 Origin { get; set; } = Vector2.Zero;
         public SpriteEffects Effects { get; set; } = SpriteEffects.None;
         public float LayerDepth { get; set; } = 0.0f;
@@ -87,6 +87,14 @@ namespace BulletHellProject.Graphics
         public void Draw(SpriteBatch spriteBatch, Vector2 position, float angle, float opacity, Color color, float scale)
         {
             Region.Draw(spriteBatch, position, color * opacity, angle, Origin, scale * this.Scale, Effects, LayerDepth);
+        }
+        public void Draw(SpriteBatch spriteBatch, Vector2 position, Rectangle targetRectangle, Vector2 origin, float angle, float opacity, Color color, float scale)
+        {
+            Region.Draw(spriteBatch, position, targetRectangle, color * opacity, angle, origin, scale * this.Scale, Effects, LayerDepth);
+        }
+        public void Draw(SpriteBatch spriteBatch, Vector2 position, Rectangle targetRectangle, Vector2 origin, float angle, float opacity, Color color, float scale, SpriteEffects effect)
+        {
+            Region.Draw(spriteBatch, position, targetRectangle, color * opacity, angle, origin, scale * this.Scale, effect, LayerDepth);
         }
     }
 }
