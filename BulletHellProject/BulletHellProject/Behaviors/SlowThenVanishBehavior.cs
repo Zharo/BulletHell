@@ -17,7 +17,7 @@ namespace BulletHellProject.Behaviors
         {
             _timer += dt;
 
-            if (bullet.RadialSpeed < 10.0f && !_waitPhase)
+            if (bullet.RadialSpeed < 50.0f && !_waitPhase)
             {
                 _waitPhase = true;
                 _timer = 0.0f;
@@ -25,11 +25,11 @@ namespace BulletHellProject.Behaviors
 
             if (_waitPhase)
             {
-                bullet.RadialSpeed = 0.0f;
+                //bullet.RadialSpeed = 0.0f;
             }
             else
             {
-                bullet.RadialSpeed /= (1 + _timer * 0.0015f);
+                bullet.RadialSpeed /= (1 + _timer * 0.0007f);
             }
             float x = bullet.Position.X + bullet.RadialSpeed * dt * (float)Math.Cos(bullet.Angle);
             float y = bullet.Position.Y + bullet.RadialSpeed * dt * (float)Math.Sin(bullet.Angle);

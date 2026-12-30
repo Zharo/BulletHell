@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+	<texture>images/characterSpriteSheet</texture>
+	<regions>
+		<region name="character_up_0" x="0" y="0" width="290" height="290"/>
+		<region name="character_left_0" x="0" y="290" width="290" height="290"/>
+		<region name="character_right_0" x="0" y="580" width="290" height="290"/>
+		<region name="character_down_0" x="0" y="0" width="290" height="290"/>
+	</regions>
+</root>

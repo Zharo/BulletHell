@@ -1,6 +1,8 @@
 ﻿using BulletHellProject.Behaviors;
 using BulletHellProject.Bullets;
+using BulletHellProject.Entities;
 using BulletHellProject.Lasers;
+using BulletHellProject.Management;
 using BulletHellProject.Patterns;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
@@ -13,37 +15,71 @@ namespace BulletHellProject.Emitters
 {
     internal class Emitter
     {
-        private IBulletPattern _bulletPattern;
+        // Patterns 
+        private IPattern _bulletPattern;
+        private IPattern _laserPattern;
+        private IPattern _curvyLaserPattern;
 
-        private BulletFactory _bulletFactory;
+        // Target
+        public ITargetable Target;
 
-        private LaserFactory _laserFactory;
+        // Emitter behavior
+        private IMoveEmitterBehavior _emitterBehavior;
 
-        public Vector2 Position { get; }
+        // Physical properties
+        public Vector2 Position;
+        public float Angle = 0f;
+        public float AngularSpeed = 0f;
+        public float Radius; // Distance from parent if any
+        public float MovementDuration; // Duration of the movement of the emitter
 
-        private List<Bullet> _bulletPool;
+        // States 
+        private bool _isFiring = false;
+        private bool _isSpinning = false;
 
-        private List<Laser> _laserPool;
+        // References
+        public Vector2 Destination;
+        public Vector2 StartPosition;
 
-        private float _timer;
+        // Projectile manager
+        private readonly ProjectileManager _projectileManager;
 
-        private float _interval;
+        // Time properties
+        private float _bulletTimer;
+        private float _laserTimer;
+        private float _curvyLaserTimer;
+        private float _movementTimer;
+        private float _laserInterval = 2f;
+        private float _bulletInterval;
+        private float _curvyLaserInterval = 2f;
 
         public Emitter() {}
-
-        public Emitter(Vector2 position, BulletFactory bulletFactory, LaserFactory laserFactory, float fireRate)
+        public Emitter(Vector2 position, ProjectileManager projectileManager, float fireRate, ITargetable target, IPattern bulletPattern, IPattern laserPattern, IPattern curvyLaserPattern)
         {
-            this._bulletPattern = new SpiralPattern();
-            this._timer = 0.0f;
-            this._interval = 1 / fireRate;
-            this._bulletPool = new List<Bullet>();
-            this._bulletFactory = bulletFactory;
-            this._laserPool = new List<Laser>();
-            this._laserFactory = laserFactory;
+            this._bulletPattern = bulletPattern;
+            this._laserPattern = laserPattern;
+            this._curvyLaserPattern = curvyLaserPattern;
+            this._bulletTimer = 0.0f;
+            this._bulletInterval = 1 / fireRate;
+            this._projectileManager = projectileManager;
+            this.Position = position;
+
+            this.Target = target;
+        }
+
+        public Emitter(Vector2 position, ProjectileManager projectileManager, float fireRate, IPattern bulletPattern, IPattern laserPattern)
+        {
+            this._bulletPattern = bulletPattern;
+            this._laserPattern = laserPattern;
+            this._bulletTimer = 0.0f;
+            this._bulletInterval = 1 / fireRate; 
+            this._projectileManager = projectileManager;
             this.Position = position;
         }
 
-        public Emitter(Vector2 position, BulletFactory bulletFactory, LaserFactory laserFactory) : this(position, bulletFactory, laserFactory, 10) {}
+        public Emitter(Vector2 position, ProjectileManager projectileManager, float fireRate) : this(position, projectileManager, fireRate, new CircularWavesPattern(), new CrossLaserPattern()) {}
+
+        public Emitter(Vector2 position, ProjectileManager projectileManager) : this(position, projectileManager, 10) {}
 
         /// <summary>
         /// Spawns a bullet at the given position with the given angle
@@ -55,14 +91,15 @@ namespace BulletHellProject.Emitters
         /// <param name="behavior"></param>
         public void SpawnBullet(Vector2 position, float angle, string type, Color coreColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, coreColor, position, angle, behavior);
-            this._bulletPool.Add(bullet);
+            this._projectileManager.SpawnBullet(position, angle, type, coreColor, behavior);
         }
-
+        public void SpawnBullet(Vector2 position, float angle, string type, Color coreColor, float scale, IMoveBehavior behavior)
+        {
+            this._projectileManager.SpawnBullet(position, angle, type, coreColor, scale, behavior);
+        }
         public void SpawnBullet(Vector2 position, float angle, string type, Color coreColor, Color haloColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, coreColor, haloColor, position, angle, behavior);
-            this._bulletPool.Add(bullet);
+            this._projectileManager.SpawnBullet(position, angle, type, coreColor, haloColor, behavior);
         }
 
         /// <summary>
@@ -76,33 +113,77 @@ namespace BulletHellProject.Emitters
         /// <param name="behavior"></param>
         public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, Color coreColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, coreColor, position, angle, spriteAngle, behavior);
-            this._bulletPool.Add(bullet);
+            this._projectileManager.SpawnBullet(position, angle, spriteAngle, type, coreColor, behavior);  
+        }
+
+        public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, Color coreColor, float scale, IMoveBehavior behavior)
+        {
+            this._projectileManager.SpawnBullet(position, angle, spriteAngle, type, coreColor, scale, behavior);
         }
 
         public void SpawnBullet(Vector2 position, float angle, float spriteAngle, string type, Color coreColor, Color haloColor, IMoveBehavior behavior)
         {
-            Bullet bullet = _bulletFactory.Create(type, coreColor, haloColor, position, angle, spriteAngle, behavior);
-            this._bulletPool.Add(bullet);
+            this._projectileManager.SpawnBullet(position, angle, spriteAngle, type, coreColor,haloColor, behavior);
+        }
+
+        public void SpawnLaser(Vector2 position, float angle, Color color, float scale, float maxLength, float lifespan)
+        {
+            this._projectileManager.SpawnLaser(position, angle, color, scale, maxLength, lifespan);
         }
 
         public void SpawnLaser(Vector2 position, float angle, Color color, float scale, float maxLength)
         {
-            Laser laser = _laserFactory.Create(color, position, angle, scale, maxLength);
-            this._laserPool.Add(laser);
+            this._projectileManager.SpawnLaser(position, angle, color, scale, maxLength);
+        }
+
+        public void SpawnLaser(Emitter referenceEmitter, float angle, Color color, float scale, float maxLength, bool active = true)
+        {
+            this._projectileManager.SpawnLaser(referenceEmitter, angle, color, scale, maxLength, active);
+        }
+
+        public void SpawnLaser(Emitter referenceEmitter, float angle, Color color, float scale, float maxLength, Vector2 positionOffset, bool active = true)
+        {
+            this._projectileManager.SpawnLaser(referenceEmitter, angle, color, scale, maxLength, positionOffset, active);
+        }
+        
+        public void SpawnCurvyLaser(Emitter referenceEmitter, ITargetable target)
+        {
+            this._projectileManager.SpawnCurvyLaser(referenceEmitter, target);
+        }
+
+        public void StartFiring()
+        {
+            this._isFiring = true;
+        }
+
+        public void StopFiring()
+        {
+            this._isFiring = false;
         }
 
         /// <summary>
-        /// Allows to remove all bullets from the screen when needed
+        /// Move the emitter to the given position in the required duration using the given movement behavior
         /// </summary>
-        public void ClearBullets()
+        /// <param name="position"></param>
+        public void MoveTo(Vector2 position, float duration, IMoveEmitterBehavior behavior)
         {
-            this._bulletPool.Clear();
+            this._movementTimer = 0;
+            this.StartPosition = this.Position;
+            this.Destination = position;
+            this.MovementDuration = duration;
+            this._emitterBehavior = behavior;
         }
 
-        public void ClearLasers()
+        public void StartSpinning(float angularSpeed, bool clockWise = true)
         {
-            this._laserPool.Clear();
+            this._isSpinning = true;
+            this.AngularSpeed = angularSpeed * (clockWise ? 1 : -1);
+        }
+
+        public void StopSpinning()
+        {
+            this._isSpinning = false;
+            this.AngularSpeed = 0f;
         }
 
         /// <summary>
@@ -111,72 +192,64 @@ namespace BulletHellProject.Emitters
         /// <param name="dt"></param>
         public void Update(float dt)
         {
-            this._timer += dt;
+            this._bulletTimer += dt;
+            this._laserTimer += dt;
+            this._curvyLaserTimer += dt;
+            this._movementTimer += dt;
 
-            if(this._timer > this._interval)
+            // Movement logic
+            
+            if(this._emitterBehavior != default(IMoveEmitterBehavior))
             {
-                // Fire a bullet at the emitter position intially
-                this._bulletPattern.Fire(this);
-
-                // Reset timer
-                this._timer = 0;
+                this._emitterBehavior.Update(this,dt);
             }
 
-            // TODO : Remove
-            if(this._timer > this._interval/2 && this._timer < this._interval/2 + 0.001f)
+            // Rotation logic
+
+            if (this._isSpinning)
             {
-                this.SpawnLaser(this.Position, (float)Math.PI * Random.Shared.Next() / 8, Random.Shared.Next()%2 == 0 ? Color.Cyan : Color.Red, 1f, 600);
+                this.Angle += this.AngularSpeed * dt;
             }
 
-            this._bulletPattern.Update(dt);
+            // Firing logic
 
-            for(int i = this._bulletPool.Count-1; i >= 0; i--)
+            if (this._isFiring)
             {
-                this._bulletPool[i].Update(dt);
-                if(this._bulletPool[i].IsOutOfBound() || !this._bulletPool[i].Active)
-                    this._bulletPool.RemoveAt(i);
-            }
-
-            for(int j = this._laserPool.Count-1; j >= 0; j--)
-            {
-                this._laserPool[j].Update(dt);
-                if (!this._laserPool[j].Active)
+                if (this._bulletPattern != null && this._bulletTimer > this._bulletInterval)
                 {
-                    this._laserPool.RemoveAt(j);
+                    this._bulletPattern.Fire(this);
+                    this._bulletTimer = 0;
+                }
+
+                if (this._laserPattern != null && this._laserTimer > this._laserInterval)
+                {
+                    this._laserPattern.Fire(this);
+                    this._laserTimer = 0;
+                }
+
+                if (this._curvyLaserPattern != null && this._curvyLaserTimer > this._curvyLaserInterval)
+                {
+                    this._curvyLaserPattern.Fire(this);
+                    this._curvyLaserTimer = 0;
                 }
             }
-        }
 
-        /// <summary>
-        /// Draws the core of the bullet
-        /// </summary>
-        /// <param name="spriteBatch"></param>
-        public void DrawCore(SpriteBatch spriteBatch)
-        {
-            foreach (Bullet bullet in this._bulletPool)
-            {
-                bullet.DrawCore(spriteBatch);
-            }
-        }
+            // Patterns logic
 
-        /// <summary>
-        /// Draws the halo of the bullet
-        /// </summary>
-        /// <param name="spriteBatch"></param>
-        public void DrawHalo(SpriteBatch spriteBatch)
-        {
-            foreach (Bullet bullet in this._bulletPool)
+            if (this._bulletPattern != null)
             {
-                bullet.DrawHalo(spriteBatch);
+                this._bulletPattern.Update(dt);
             }
-        }
+            
+            if(this._laserPattern != null && this._isFiring)
+            {
+                this._laserPattern.Update(dt, this);
+            }
 
-        public void DrawLasers(SpriteBatch spriteBatch, float time)
-        {
-            foreach (Laser laser in this._laserPool)
+            if (this._curvyLaserPattern != null)
             {
-                laser.Draw(spriteBatch, time);
+                this._curvyLaserPattern.Update(dt);
             }
-        }
+        }       
     }
 }

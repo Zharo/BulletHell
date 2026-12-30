@@ -1,4 +1,5 @@
-﻿using BulletHellProject.Graphics;
+﻿using BulletHellProject.Emitters;
+using BulletHellProject.Graphics;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using System;
@@ -23,6 +24,7 @@ namespace BulletHellProject.Lasers
 
         // Physical properties
         Vector2 Position;
+        Vector2 PositionOffset = Vector2.Zero;
         float Angle = (float)Math.PI/2; // At rest, pointing bottom
         float CurrentLength = 0.0f; // Without information, body is not drawn
         float Speed = 3000.0f;
@@ -30,7 +32,7 @@ namespace BulletHellProject.Lasers
         float Scale = 1.0f;
 
         // Animation properties
-        float FiringTime = 3f; // The laser will fire 3s avec aiming
+        float FiringTime = 1.5f; // The laser will fire 1.5s after aiming
         private float _animationTimer = 0.0f; // Timer to switch between states
         private float _animationPeriod = 0.05f; // Frequency of the state transition
 
@@ -39,13 +41,16 @@ namespace BulletHellProject.Lasers
 
         // Laser life management properties
         private float _timer = 0.0f; // Global timer of the laser
-        private float _lifeSpan = 8f;
+        private float _lifeSpan = 4f; // 4s by default
         public bool Active = true;
+
+        // References
+        Emitter ReferenceEmitter;
 
         // All the sprites for the states and parts of the laser
         public List<List<Sprite>> laserSprites = new List<List<Sprite>>();
 
-        public Laser(TextureAtlas atlas, Color color, Vector2 position, float angle, float scale, float maxLength)
+        public Laser(TextureAtlas atlas, Color color, Vector2 position, float angle, float scale, float maxLength, float lifespan)
         {
             for (int i = 0; i < Enum.GetNames(typeof(States)).Length; i++)
             {
@@ -63,8 +68,39 @@ namespace BulletHellProject.Lasers
             this.Position = position;
             this.MaxLength = maxLength;
             this.Color = color;
+            this._lifeSpan = lifespan;
             this._animationPeriod = this.MaxLength / this.Speed;
         }
+        public Laser(TextureAtlas atlas, Color color, Emitter referenceEmitter, float angle, float scale, float maxLength, Vector2 positionOffset, bool active)
+        {
+            for (int i = 0; i < Enum.GetNames(typeof(States)).Length; i++)
+            {
+                List<Sprite> laserPartsSprites = new List<Sprite>();
+
+                for (int j = 0; j < Enum.GetNames(typeof(Parts)).Length; j++)
+                {
+                    laserPartsSprites.Add(atlas.CreateSprite($"{i}{j}"));
+                }
+                laserSprites.Add(laserPartsSprites);
+            }
+
+            this.Angle = angle;
+            this.Scale = scale;
+            this.Active = active;
+            this.ReferenceEmitter = referenceEmitter;
+            this.PositionOffset = positionOffset;
+            this.Position = referenceEmitter.Position + this.PositionOffset;
+            this.MaxLength = maxLength;
+            this.Color = color;
+            this._lifeSpan = 4;
+            this._animationPeriod = this.MaxLength / this.Speed;
+        }
+
+        public Laser(TextureAtlas atlas, Color color, Emitter referenceEmitter, float angle, float scale, float maxLength, bool active) : this(atlas, color, referenceEmitter, angle, scale, maxLength, Vector2.Zero, true) {}
+
+        public Laser(TextureAtlas atlas, Color color, Emitter referenceEmitter, float angle, float scale, float maxLength) : this(atlas, color, referenceEmitter, angle, scale, maxLength, true) {}
+
+        public Laser(TextureAtlas atlas, Color color, Vector2 position, float angle, float scale, float maxLength) : this(atlas, color, position, angle, scale, maxLength, 4) {}
 
         /// <summary>
         /// Default constructor
@@ -116,40 +152,44 @@ namespace BulletHellProject.Lasers
             Sprite baseSprite = this.laserSprites[(int) State][(int) Parts.BASE];
             Sprite bodySprite = this.laserSprites[(int) State][(int)Parts.BODY];
             Sprite endSprite = this.laserSprites[(int) State][(int)Parts.END];
+            baseSprite.Scale = new Vector2(scale, scale);
+            bodySprite.Scale = new Vector2(scale, scale);
+            endSprite.Scale = new Vector2(scale, scale);
+
+            float angle = this.ReferenceEmitter.Angle + this.Angle;
 
             // Unitary vector pointing in the direction of the laszer
-            Vector2 direction = new Vector2((float) Math.Cos(this.Angle), (float) Math.Sin(this.Angle));
+            Vector2 direction = new Vector2((float) Math.Cos(angle), (float) Math.Sin(angle));
 
             // Initial position of the cursor for drawing the laser
             Vector2 currentPosition = this.Position;
 
             // If the length of the laser is less than the base length, truncate it
-            int visibleBaseWidth = (int)Math.Min(baseSprite.Width*scale, this.CurrentLength*scale);
+            int visibleBaseWidth = (int)Math.Min(baseSprite.Width, this.CurrentLength);
 
             if (visibleBaseWidth > 0)
             {
 
-                Rectangle truncatedBase = new Rectangle(baseSprite.Region.TextureRectangle.X, baseSprite.Region.TextureRectangle.Y, visibleBaseWidth, baseSprite.Region.TextureHeight);
+                Rectangle truncatedBase = new Rectangle(baseSprite.Region.TextureRectangle.X, baseSprite.Region.TextureRectangle.Y, (int) Math.Round(visibleBaseWidth/scale), baseSprite.Region.TextureHeight);
 
                 // Draw the base of the laser
                 baseSprite.Draw(
                     spriteBatch,
-                    currentPosition + direction * visibleBaseWidth * scale / 2f,
+                    currentPosition + direction * visibleBaseWidth / 2f,
                     truncatedBase,
-                    new Vector2(visibleBaseWidth / 2f, baseSprite.Region.TextureHeight / 2f),
-                    this.Angle,
+                    new Vector2((int) Math.Round(visibleBaseWidth/scale) / 2f, baseSprite.Region.TextureHeight / 2f),
+                    angle,
                     opacity,
                     color,
-                    scale,
                     effect);
             }
 
             // After drawing the base or part of it, move to the edge of the drawn texture
-            currentPosition += direction * visibleBaseWidth * scale;
+            currentPosition += direction * visibleBaseWidth;
 
             // Metrics to draw the body of the laser by repeating its texture or truncating it
-            float maxBodyLength = Math.Max(0f, this.MaxLength*scale - baseSprite.Width*scale - endSprite.Width*scale);
-            float remainingAfterBase = Math.Max(0f, this.CurrentLength * scale - visibleBaseWidth*scale);
+            float maxBodyLength = Math.Max(0f, this.MaxLength - baseSprite.Width - endSprite.Width);
+            float remainingAfterBase = Math.Max(0f, this.CurrentLength - visibleBaseWidth);
             float bodyLength = Math.Min(remainingAfterBase, maxBodyLength);
             float remainingLength = bodyLength;
 
@@ -157,53 +197,51 @@ namespace BulletHellProject.Lasers
             while (remainingLength >= 1f)
             {
                 // Compute the segment that must be drawn
-                int segmentWidth = (int)Math.Min(remainingLength, bodySprite.Region.TextureRectangle.Width);
+                int segmentWidth = (int) Math.Min(remainingLength, bodySprite.Width);
                 int segmentHeight = bodySprite.Region.TextureHeight;
 
                 if(segmentWidth > 0)
                 {
-                    Rectangle targetRectangle = new Rectangle(bodySprite.Region.TextureRectangle.X, bodySprite.Region.TextureRectangle.Y, segmentWidth, segmentHeight);
+                    Rectangle targetRectangle = new Rectangle(bodySprite.Region.TextureRectangle.X, bodySprite.Region.TextureRectangle.Y, (int) Math.Round(segmentWidth/scale), segmentHeight);
 
                     // Draw the body of the laser
                     bodySprite.Draw(
                         spriteBatch,
-                        currentPosition + direction * segmentWidth * scale / 2f, // Center at the middle of the segment
+                        currentPosition + direction * segmentWidth / 2f, // Center at the middle of the segment
                         targetRectangle,
-                        new Vector2(segmentWidth / 2f, segmentHeight / 2f),
-                        this.Angle,
+                        new Vector2((int) Math.Round(segmentWidth/scale) / 2f, segmentHeight / 2f),
+                        angle,
                         opacity,
                         color,
-                        scale,
                         effect
                     );
                 }
 
                 // Once the body part has been draw, move to the edge of the drawn texture
-                currentPosition += direction * segmentWidth * scale;
+                currentPosition += direction * segmentWidth;
                 // Substract the drawn texture width to know what is left
                 remainingLength -= segmentWidth;
             }
 
             // Once all the body has been drawn, move to the edge of the body to draw the end
-            currentPosition += direction * remainingLength;
+            //currentPosition += direction * remainingLength;
 
             // If the length of the laser is less than the max length, truncate the end
-            int visibleEndWidth = (int)Math.Min(endSprite.Width*scale, remainingAfterBase-bodyLength);
+            int visibleEndWidth = (int)Math.Min(endSprite.Width, remainingAfterBase-bodyLength);
 
             if (visibleEndWidth > 0)
             {
-                Rectangle truncatedEnd = new Rectangle(endSprite.Region.TextureRectangle.X, endSprite.Region.TextureRectangle.Y, visibleEndWidth, endSprite.Region.TextureHeight);
+                Rectangle truncatedEnd = new Rectangle(endSprite.Region.TextureRectangle.X, endSprite.Region.TextureRectangle.Y, (int) Math.Round(visibleEndWidth/scale), endSprite.Region.TextureHeight);
 
                 // Draw the end of the laser
                 endSprite.Draw(
                     spriteBatch,
-                    currentPosition + direction * visibleEndWidth * scale / 2f,
+                    currentPosition + direction * visibleEndWidth / 2f,
                     truncatedEnd,
-                    new Vector2(visibleEndWidth / 2f, endSprite.Region.TextureHeight / 2f),
-                    this.Angle,
+                    new Vector2((int) Math.Round(visibleEndWidth/scale) / 2f, endSprite.Region.TextureHeight / 2f),
+                    angle,
                     opacity,
                     color,
-                    scale,
                     effect);
             }
         }
@@ -215,6 +253,11 @@ namespace BulletHellProject.Lasers
         public void Update(float dt)
         {
             this._timer += dt;
+
+            if(this.ReferenceEmitter != default(Emitter))
+            {
+                this.Position = this.ReferenceEmitter.Position + this.PositionOffset;
+            }
 
             if (this._timer > this._lifeSpan)
             {
@@ -237,7 +280,7 @@ namespace BulletHellProject.Lasers
                 }
                 else if (this._animationTimer >= this._animationPeriod)
                 {
-                    this.State = this.State == States.FADING ? this.State = States.FADING : this.State + 1; // Change state if not in the last state
+                    this.State = this.State == States.FADING ? this.State = States.FADING : this.State+1 ; // Change state if not in the last state
                     this._animationTimer = 0; // Reset animation timer
                 }
                 else

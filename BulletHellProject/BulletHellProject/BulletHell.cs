@@ -1,7 +1,10 @@
 ﻿using BulletHellProject.Bullets;
 using BulletHellProject.Emitters;
+using BulletHellProject.Entities;
 using BulletHellProject.Graphics;
 using BulletHellProject.Lasers;
+using BulletHellProject.Levels;
+using BulletHellProject.Management;
 using Microsoft.Xna.Framework;
 using Microsoft.Xna.Framework.Graphics;
 using Microsoft.Xna.Framework.Input;
@@ -19,14 +22,19 @@ namespace BulletHellProject
         private GraphicsDeviceManager _graphics;
         private SpriteBatch _spriteBatch;
 
-        private TextureAtlas _bulletAtlas, _laserAtlas;
+        private TextureAtlas _bulletAtlas, _laserAtlas, _characterAtlas;
 
         private BulletFactory _bulletFactory;
         private Emitter _bulletEmitter;
 
         private LaserFactory _laserFactory;
+        private CurvyLaserFactory _curvyLaserFactory;
+
+        private Player _player;
 
         private RenderTarget2D _lightMask;
+
+        Level level;
 
         // Constants
         public const int WindowsHeight = 1000;
@@ -57,8 +65,11 @@ namespace BulletHellProject
             // Anything depending on what is loaded in LoadContent should be done here, not before base.Initialize()
             _bulletFactory = new BulletFactory(_bulletAtlas);
             _laserFactory = new LaserFactory(_laserAtlas);
+            _curvyLaserFactory = new CurvyLaserFactory(_bulletAtlas);
 
-            _bulletEmitter = new Emitter(new Vector2(_graphics.PreferredBackBufferWidth, _graphics.PreferredBackBufferHeight)*0.5f, _bulletFactory, _laserFactory, 5.0f);
+            _player = new Player(_characterAtlas);
+
+            level = new Level(_bulletFactory, _laserFactory, _curvyLaserFactory, _player, WindowsWidth, WindowsHeight);  
         }
 
         protected override void LoadContent()
@@ -69,16 +80,23 @@ namespace BulletHellProject
 
             _bulletAtlas = TextureAtlas.FromXmlFile(Content, "images/TestSpriteSheetRegions.xml");
             _laserAtlas = TextureAtlas.FromXmlFile(Content, "images/LaserSpriteSheetRegions.xml");
+            _characterAtlas = TextureAtlas.FromXmlFile(Content, "images/CharacterSpriteSheetRegions.xml");
             _lightMask = new RenderTarget2D(GraphicsDevice, WindowsWidth, WindowsHeight);
         }
 
         protected override void Update(GameTime gameTime)
         {
+            InputManager.Update();
+
             if (GamePad.GetState(PlayerIndex.One).Buttons.Back == ButtonState.Pressed || Keyboard.GetState().IsKeyDown(Keys.Escape))
                 Exit();
 
             // Update logic
-            _bulletEmitter.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
+            //_bulletEmitter.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
+
+            level.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
+
+            _player.Update((float)gameTime.ElapsedGameTime.TotalSeconds);
 
             base.Update(gameTime);
         }
@@ -94,25 +112,36 @@ namespace BulletHellProject
         {
             GraphicsDevice.SetRenderTarget(_lightMask);
 
-            GraphicsDevice.Clear(Color.Black*0.2f);
+            GraphicsDevice.Clear(Color.Transparent);
 
             // Rendering sprites         
 
             _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, samplerState: SamplerState.PointClamp);
 
-            _bulletEmitter.DrawHalo(_spriteBatch);
+            //_bulletEmitter.DrawHalo(_spriteBatch);
 
-            _bulletEmitter.DrawLasers(_spriteBatch, (float)gameTime.TotalGameTime.TotalSeconds);
+            level.RenderHalo(_spriteBatch, gameTime);
+
+            //_bulletEmitter.DrawLasers(_spriteBatch, (float)gameTime.TotalGameTime.TotalSeconds);
+
+            _spriteBatch.End();
+
+            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, samplerState: SamplerState.PointClamp);
+
+            _player.Draw(_spriteBatch);
 
             _spriteBatch.End();
 
             GraphicsDevice.SetRenderTarget(null);
 
-            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive);//, transformMatrix: Matrix.CreateTranslation(new Vector3(-WindowsWidth/2, -WindowsHeight/2, 0))*Matrix.CreateScale(2.0f)*Matrix.CreateTranslation(WindowsWidth/2, WindowsHeight/2, 0));          
+            GraphicsDevice.Clear(Color.Black);
+
+            _spriteBatch.Begin(SpriteSortMode.Deferred, BlendState.Additive, samplerState: SamplerState.PointClamp);//, transformMatrix: Matrix.CreateTranslation(new Vector3(-WindowsWidth/2, -WindowsHeight/2, 0))*Matrix.CreateScale(2.0f)*Matrix.CreateTranslation(WindowsWidth/2, WindowsHeight/2, 0));          
 
             _spriteBatch.Draw(_lightMask, Vector2.Zero, Color.White);
 
-            _bulletEmitter.DrawCore(_spriteBatch);
+            //_bulletEmitter.DrawCore(_spriteBatch);
+            level.RenderCore(_spriteBatch);
 
             _spriteBatch.End();
 

@@ -9,7 +9,7 @@ using System.Threading;
 
 namespace BulletHellProject.Patterns
 {
-    internal class SpiralPattern : IBulletPattern
+    internal class SpiralPattern : IPattern
     {
         private float _timer;
 
@@ -71,6 +71,11 @@ namespace BulletHellProject.Patterns
                 _angularSpeed *= -1;
                 _timer = 0.0f;
             }
+        }
+
+        public void Update(float dt, Emitter emitter)
+        {
+            throw new NotImplementedException();
         }
     }
 }

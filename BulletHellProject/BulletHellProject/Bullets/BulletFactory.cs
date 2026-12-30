@@ -97,6 +97,23 @@ namespace BulletHellProject.Bullets
             return bullet;
         }
 
+        public Bullet Create(string type, Color coreColor, Vector2 initPos, float angle, float spriteAngle, float scale, IMoveBehavior behavior)
+        {
+            Sprite bulletSprite = _textureAtlas.CreateSprite(type);
+            Bullet bullet = new Bullet();
+
+            if (bulletSprite != null)
+            {
+                bullet = new Bullet(bulletSprite, type, coreColor, initPos.X, initPos.Y, angle, spriteAngle, scale, behavior);
+            }
+            else
+            {
+                throw new Exception($"Problem creating bullet sprite : does region {type} exist ?");
+            }
+
+            return bullet;
+        }
+
         public Bullet Create(string type, Color coreColor, Color haloColor, Vector2 initPos, float angle, float spriteAngle, IMoveBehavior behavior)
         {
             Sprite bulletSprite = _textureAtlas.CreateSprite(type);

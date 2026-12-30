@@ -29,23 +29,23 @@
 		<region name="02" x="686" y="0" width="178" height="242"/>
 
 		<!-- Ligne 1 : Faisceau lisse fin avec volutes (axe central Y_local = 111) -->
-		<region name="10" x="0" y="246" width="288" height="210"/>
-		<region name="11" x="288" y="246" width="288" height="210"/>
+		<region name="10" x="0" y="246" width="300" height="210"/>
+		<region name="11" x="300" y="246" width="100" height="210"/>
 		<region name="12" x="576" y="246" width="288" height="210"/>
 
 		<!-- Ligne 2 : Faisceau épais intense (axe central Y_local = 109) -->
 		<region name="20" x="0" y="467" width="90" height="222"/>
-		<region name="21" x="288" y="467" width="288" height="222"/>
-		<region name="22" x="726" y="467" width="138" height="222"/>
+		<region name="21" x="92" y="467" width="300" height="222"/>
+		<region name="22" x="577" y="467" width="288" height="222"/>
 
 		<!-- Ligne 3 : Rayon électrique / éclairs (axe central Y_local = 111) -->
-		<region name="30" x="0" y="703" width="288" height="210"/>
+		<region name="30" x="0" y="703" width="188" height="210"/>
 		<region name="31" x="288" y="703" width="288" height="210"/>
 		<region name="32" x="576" y="703" width="288" height="210"/>
 
 		<!-- Ligne 4 : Rayon crépitant à particules (axe central Y_local = 109) -->
-		<region name="40" x="0" y="930" width="288" height="212"/>
-		<region name="41" x="288" y="930" width="288" height="212"/>
-		<region name="42" x="460" y="930" width="288" height="212"/>
+		<region name="40" x="0" y="930" width="188" height="212"/>
+		<region name="41" x="400" y="930" width="160" height="212"/>
+		<region name="42" x="560" y="930" width="188" height="212"/>
 	</regions>
 </root>

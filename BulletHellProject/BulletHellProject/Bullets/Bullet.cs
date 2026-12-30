@@ -23,6 +23,7 @@ namespace BulletHellProject.Bullets
         public float Radius { get; set; } = 0.0f;         // Distance from emitter (initially 0)
         public float RadialSpeed { get; set; } = 100.0f;  
         public float AngularSpeed { get; set; } = 0.0f;
+        public float Scale = 1.0f;
         public Vector2 Speed { get; set; } = Vector2.Zero; // The vectorial speed
         public Vector2 HaloSpeed { get; set; } = Vector2.Zero;
         public Rectangle Hitbox { get; set; }             
@@ -30,7 +31,7 @@ namespace BulletHellProject.Bullets
         
         private float _timer = 0.0f;                      // Bullets have an internal timer
 
-        private float _lifespan = 6.0f;
+        private float _lifespan = 15.0f;
 
         public IMoveBehavior Behavior { get; set; }
 
@@ -101,6 +102,21 @@ namespace BulletHellProject.Bullets
             this.Behavior = behavior;
         }
 
+        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle, float spriteAngle, float scale, IMoveBehavior behavior)
+        {
+            this.Sprite = sprite;
+            this.Type = bulletType;
+            this.CoreColor = coreColor;
+            this.Position = new Vector2(posx, posy);
+            this.HaloPosition = this.Position;
+            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
+            this.Angle = angle;
+            this.SpriteAngle = spriteAngle;
+            this.Behavior = behavior;
+            this.Scale = scale;
+            this.Sprite.Scale = new Vector2(scale,scale);
+        }
+
         public Bullet(Sprite sprite, string bulletType, Color coreColor, Color haloColor, float posx, float posy, float angle, float spriteAngle, IMoveBehavior behavior)
         {
             this.Sprite = sprite;
@@ -115,20 +131,6 @@ namespace BulletHellProject.Bullets
             this.Behavior = behavior;
         }
 
-        public Bullet(Sprite sprite, string bulletType, Color coreColor, float posx, float posy, float angle, float angularSpeed, float spriteAngle, IMoveBehavior behavior)
-        {
-            this.Sprite = sprite;
-            this.Type = bulletType;
-            this.CoreColor = coreColor;
-            this.Position = new Vector2(posx, posy);
-            this.HaloPosition = this.Position;
-            this.Hitbox = new Rectangle((int)posx, (int)posy, (int)Sprite.Width, (int)Sprite.Height);
-            this.Angle = angle;
-            this.AngularSpeed = angularSpeed;
-            this.SpriteAngle = spriteAngle;
-            this.Behavior = behavior;
-        }
-
         /*
         public Vector2 computeCartesianSpeed()
         {
@@ -138,7 +140,7 @@ namespace BulletHellProject.Bullets
 
         public bool IsOutOfBound()
         {
-            return (Position.X > BulletHell.WindowsWidth || Position.X < 0 || Position.Y > BulletHell.WindowsHeight || Position.Y < 0);
+            return (Position.X-this.Sprite.Width/2 > BulletHell.WindowsWidth || Position.X+this.Sprite.Width/2 < 0 || Position.Y-this.Sprite.Height/2 > BulletHell.WindowsHeight || Position.Y+this.Sprite.Height/2 < 0);
         }
 
         /// <summary>

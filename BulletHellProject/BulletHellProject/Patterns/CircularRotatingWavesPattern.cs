@@ -7,7 +7,7 @@ using System.Text;
 
 namespace BulletHellProject.Patterns
 {
-    internal class CircularRotatingWavesPattern : IBulletPattern
+    internal class CircularRotatingWavesPattern : IPattern
     {
         private float _timer;
         private int _parityChecker = 0;
@@ -30,6 +30,11 @@ namespace BulletHellProject.Patterns
         public void Update(float dt)
         {
             _timer += dt;
+        }
+
+        public void Update(float dt, Emitter emitter)
+        {
+            throw new NotImplementedException();
         }
 
         public void UpdateParityChecker()

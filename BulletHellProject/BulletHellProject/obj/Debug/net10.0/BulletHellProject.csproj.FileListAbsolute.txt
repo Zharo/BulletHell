@@ -112,3 +112,5 @@ C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellP
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\laserSpriteSheet.jpg
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\laserSpriteSheet.xnb
 C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\LaserSpriteSheetRegions.xml
+C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\characterSpriteSheet.xnb
+C:\Users\Anwender\Documents\Projets Git\BulletHell\BulletHellProject\BulletHellProject\bin\Debug\net10.0\Content\images\CharacterSpriteSheetRegions.xml

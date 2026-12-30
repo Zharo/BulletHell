@@ -25,6 +25,21 @@
 /processorParam:TextureFormat=Color
 /build:images/bulletSpritesheet.png
 
+#begin images/characterSpriteSheet.jpg
+/importer:TextureImporter
+/processor:TextureProcessor
+/processorParam:ColorKeyColor=255,0,255,255
+/processorParam:ColorKeyEnabled=True
+/processorParam:GenerateMipmaps=False
+/processorParam:PremultiplyAlpha=True
+/processorParam:ResizeToPowerOfTwo=False
+/processorParam:MakeSquare=False
+/processorParam:TextureFormat=Color
+/build:images/characterSpriteSheet.jpg
+
+#begin images/CharacterSpriteSheetRegions.xml
+/copy:images/CharacterSpriteSheetRegions.xml
+
 #begin images/laserSpriteSheet.jpg
 /importer:TextureImporter
 /processor:TextureProcessor
