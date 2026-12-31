@@ -200,5 +200,32 @@ namespace BulletHellProject.Management
                 laser.Draw(spriteBatch, time);
             }
         }
+
+        /// <summary>
+        /// Checks if a player touched any projectile in the game
+        /// </summary>
+        /// <param name="position"></param>
+        /// <param name="hitbox"></param>
+        /// <returns></returns>
+        /// <exception cref="NotImplementedException"></exception>
+        internal bool CheckEnemyProjectileHit(Vector2 playerPosition, Rectangle playerHitbox)
+        {
+            bool isHit = false;
+
+            foreach (Bullet bullet in this._bulletPool)
+            {
+                if (bullet.Hitbox.Intersects(playerHitbox))
+                {
+                    isHit = true;
+                    break;
+                }
+            }
+            
+            // TODO : Manage the Laser collisions (project the player position as if it was in the laser basis, so the laser can have a rectangle hitbox)
+            
+            // TODO : Manage the CurvyLasers collisions
+
+            return isHit;
+        }
     }
 }

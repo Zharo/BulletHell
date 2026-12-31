@@ -175,16 +175,16 @@ namespace BulletHellProject.Bullets
             if (_timer > _lifespan)
             {
                 this.Active = false;
-            }
-
-            // TODO
-            Hitbox = new Rectangle((int)Position.X, (int)Position.Y, (int)Sprite.Width, (int)Sprite.Height);
+            }          
 
             // The MoveBehavior updates the bullet coordinates itself
             Behavior.Update(this, dt);
 
             // The halo (if any) follows the position of the bullet
             this.UpdateHalo(dt);
+
+            // TODO
+            Hitbox = new Rectangle((int)Position.X, (int)Position.Y, (int)Sprite.Width, (int)Sprite.Height);
         }
 
         /// <summary>

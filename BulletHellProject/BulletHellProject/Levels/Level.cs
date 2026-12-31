@@ -31,6 +31,8 @@ namespace BulletHellProject.Levels
 
         private float _timer = 0.0f;
 
+        private ITargetable _player;
+
         // TODO : Create main class and sub class for the different levels (interface ?)
         public Level(BulletFactory bulletFactory, LaserFactory laserFactory, CurvyLaserFactory curvyLaserFactory, ITargetable player, int screenWidth, int screenHeight) 
         {
@@ -44,6 +46,8 @@ namespace BulletHellProject.Levels
             this._screenHeight = screenHeight;
 
             this._projectileManager = new ProjectileManager(bulletFactory, laserFactory, curvyLaserFactory);
+
+            this._player = player;
 
             this._timeline = new Timeline()
                 .Do(() =>
@@ -126,6 +130,17 @@ namespace BulletHellProject.Levels
 
         }
 
+        public void ManageCollisions()
+        {
+            if(this._player.IsAlive && !this._player.IsHit)
+            {
+                if(this._projectileManager.CheckEnemyProjectileHit(this._player.Position, this._player.Hitbox))
+                {
+                    this._player.OnHit();
+                }
+            }
+        }
+
         public void RenderHalo(SpriteBatch spriteBatch, GameTime gameTime)
         {
             this._projectileManager.DrawHalo(spriteBatch);
@@ -149,6 +164,8 @@ namespace BulletHellProject.Levels
             }       
 
             this._timer += dt;
+
+            this.ManageCollisions();
         }
     }
 }

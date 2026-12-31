@@ -3,16 +3,48 @@
   "WorkspaceRootPath": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\bullets\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\bullets\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\levels\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\levels\\level.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\management\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\management\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\lasers\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\lasers\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\graphics\\textureatlas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\graphics\\textureatlas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\entities\\player.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\entities\\itargetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\entities\\itargetable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\graphics\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\graphics\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\behaviors\\constantemitterbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\behaviors\\constantemitterbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\content\\images\\characterspritesheetregions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\content\\images\\characterspritesheetregions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\bullethell.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\lasers\\curvylaser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -27,10 +59,6 @@
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\lasers\\curvylaserfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\management\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\management\\projectilemanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\emitters\\emitter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\emitters\\emitter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
@@ -39,24 +67,8 @@
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\behaviors\\easedemitterbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\behaviors\\constantemitterbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\behaviors\\constantemitterbehavior.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\management\\inputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\management\\inputmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\graphics\\textureatlas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\graphics\\textureatlas.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\content\\images\\characterspritesheetregions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\content\\images\\characterspritesheetregions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\lasers\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\lasers\\laser.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\content\\images\\testspritesheetregions.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
@@ -65,10 +77,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\bullets\\bulletfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\bullets\\bulletfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\bullets\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\bullets\\bullet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\patterns\\circularwavespattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -93,10 +101,6 @@
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\patterns\\circularrotatingwavespattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\patterns\\circularrotatingwavespattern.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\graphics\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|solutionrelative:bullethellproject\\graphics\\sprite.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{9DF86D0D-6B93-4DA1-84C3-3353B2DF1E3D}|BulletHellProject\\BulletHellProject.csproj|c:\\users\\anwender\\documents\\projets git\\bullethell\\bullethellproject\\bullethellproject\\graphics\\textureregion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
@@ -181,50 +185,37 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 2,
+          "SelectedChildIndex": 10,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "SimpleCurvyLaserPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "ITargetable.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Entities\\ITargetable.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Entities\\ITargetable.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Entities\\ITargetable.cs",
+              "RelativeToolTip": "BulletHellProject\\Entities\\ITargetable.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T18:27:38.58Z",
+              "WhenOpened": "2026-12-31T00:31:40.595Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "ConstantEmitterBehavior.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
-              "RelativeToolTip": "BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
-              "ViewState": "AgIAAAYAAAAAAAAAAAAWwB0AAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:59:24.678Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Level.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Levels\\Level.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Levels\\Level.cs",
               "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Levels\\Level.cs",
               "RelativeToolTip": "BulletHellProject\\Levels\\Level.cs",
-              "ViewState": "AgIAADgAAAAAAAAAAAAgwHwAAAARAAAAAAAAAA==",
+              "ViewState": "AgIAAI8AAAAAAAAAAAAAAKcAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-29T15:42:11.815Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
+              "DocumentIndex": 4,
               "Title": "TextureAtlas.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Graphics\\TextureAtlas.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Graphics\\TextureAtlas.cs",
@@ -237,46 +228,33 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "EasedEmitterBehavior.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
-              "RelativeToolTip": "BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAWwCAAAABTAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:18:36.661Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 6,
+              "DocumentIndex": 2,
               "Title": "ProjectileManager.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\ProjectileManager.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Management\\ProjectileManager.cs",
               "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\ProjectileManager.cs",
               "RelativeToolTip": "BulletHellProject\\Management\\ProjectileManager.cs",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAswJAAAAA5AAAAAAAAAA==",
+              "ViewState": "AgIAANAAAAAAAAAAAAAswN8AAACZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T14:29:17.953Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 5,
               "Title": "Player.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Entities\\Player.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Entities\\Player.cs",
               "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Entities\\Player.cs",
               "RelativeToolTip": "BulletHellProject\\Entities\\Player.cs",
-              "ViewState": "AgIAAAsAAAAAAAAAAAAAAEcAAAANAAAAAAAAAA==",
+              "ViewState": "AgIAAMEAAAAAAAAAAAAAANEAAAAeAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-30T20:17:58.886Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
+              "DocumentIndex": 13,
               "Title": "CurvyLaserFactory.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\CurvyLaserFactory.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\CurvyLaserFactory.cs",
@@ -284,12 +262,11 @@
               "RelativeToolTip": "BulletHellProject\\Lasers\\CurvyLaserFactory.cs",
               "ViewState": "AgIAAAIAAAAAAAAAAAAswBUAAAAbAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T17:57:14.86Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T17:57:14.86Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 3,
+              "DocumentIndex": 11,
               "Title": "CurvyLaser.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\CurvyLaser.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\CurvyLaser.cs",
@@ -297,12 +274,11 @@
               "RelativeToolTip": "BulletHellProject\\Lasers\\CurvyLaser.cs",
               "ViewState": "AgIAADMAAAAAAAAAAAAkwEoAAABHAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T17:25:41.489Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T17:25:41.489Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 10,
               "Title": "BulletHell.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\BulletHell.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\BulletHell.cs",
@@ -310,207 +286,62 @@
               "RelativeToolTip": "BulletHellProject\\BulletHell.cs",
               "ViewState": "AgIAAHAAAAAAAAAAAAAAAIAAAABLAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-20T20:32:40.093Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-20T20:32:40.093Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 13,
-              "Title": "Laser.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\Laser.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\Laser.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\Laser.cs",
-              "RelativeToolTip": "BulletHellProject\\Lasers\\Laser.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHMAAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T12:08:38.54Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Emitter.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Emitters\\Emitter.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Emitters\\Emitter.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Emitters\\Emitter.cs",
-              "RelativeToolTip": "BulletHellProject\\Emitters\\Emitter.cs",
-              "ViewState": "AgIAAIUAAAAAAAAAAAAkwJYAAAAvAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T17:50:52.363Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "CircularWavesPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularWavesPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CircularWavesPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularWavesPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\CircularWavesPattern.cs",
-              "ViewState": "AgIAAAcAAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T15:52:37.57Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "IPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\IPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\IPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\IPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\IPattern.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAUAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T17:54:22.037Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "TestSpriteSheetRegions.xml",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
-              "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
-              "RelativeToolTip": "BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2026-12-30T16:05:32.377Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "InputManager.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\InputManager.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Management\\InputManager.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\InputManager.cs",
-              "RelativeToolTip": "BulletHellProject\\Management\\InputManager.cs",
-              "ViewState": "AgIAACYAAAAAAAAAAAAowD4AAAAJAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T20:06:52.357Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
+              "DocumentIndex": 9,
               "Title": "CharacterSpriteSheetRegions.xml",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\CharacterSpriteSheetRegions.xml",
               "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\CharacterSpriteSheetRegions.xml",
               "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\CharacterSpriteSheetRegions.xml",
               "RelativeToolTip": "BulletHellProject\\Content\\images\\CharacterSpriteSheetRegions.xml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAvAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAmAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
               "WhenOpened": "2026-12-30T20:24:59.575Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 15,
-              "Title": "BulletFactory.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\BulletFactory.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Bullets\\BulletFactory.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\BulletFactory.cs",
-              "RelativeToolTip": "BulletHellProject\\Bullets\\BulletFactory.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAYwGoAAAAgAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "Laser.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\Laser.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\Laser.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\Laser.cs",
+              "RelativeToolTip": "BulletHellProject\\Lasers\\Laser.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAAGAAAABAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T17:11:34.002Z",
+              "WhenOpened": "2026-12-24T12:08:38.54Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
+              "DocumentIndex": 0,
               "Title": "Bullet.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\Bullet.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Bullets\\Bullet.cs",
               "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\Bullet.cs",
               "RelativeToolTip": "BulletHellProject\\Bullets\\Bullet.cs",
-              "ViewState": "AgIAAH4AAAAAAAAAAAAAAI8AAAAJAAAAAAAAAA==",
+              "ViewState": "AgIAAKsAAAAAAAAAAAAQwLoAAABsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-01-31T16:56:35.296Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 20,
-              "Title": "LaserFactory.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\LaserFactory.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\LaserFactory.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\LaserFactory.cs",
-              "RelativeToolTip": "BulletHellProject\\Lasers\\LaserFactory.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAaAAAAAAAAAA==",
+              "DocumentIndex": 15,
+              "Title": "EasedEmitterBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
+              "RelativeToolTip": "BulletHellProject\\Behaviors\\EasedEmitterBehavior.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAWwCAAAABTAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-24T12:08:49.135Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:18:36.661Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 19,
-              "Title": "ProgressiveSpiralLaserPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAYAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T12:12:53.98Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "LaserSpriteSheetRegions.xml",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
-              "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
-              "RelativeToolTip": "BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
-              "ViewState": "AgIAABAAAAAAAAAAAAAswB8AAAA3AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
-              "WhenOpened": "2026-12-24T12:01:48.861Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "CircularRotatingWavesPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T16:56:42.013Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "CrossLaserPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CrossLaserPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CrossLaserPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CrossLaserPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\CrossLaserPattern.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAmwC0AAAANAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T14:21:39.29Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "SpiralPattern.cs",
-              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SpiralPattern.cs",
-              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\SpiralPattern.cs",
-              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SpiralPattern.cs",
-              "RelativeToolTip": "BulletHellProject\\Patterns\\SpiralPattern.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-10T15:12:38.568Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
+              "DocumentIndex": 7,
               "Title": "Sprite.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Graphics\\Sprite.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Graphics\\Sprite.cs",
@@ -523,7 +354,176 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ConstantEmitterBehavior.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
+              "RelativeToolTip": "BulletHellProject\\Behaviors\\ConstantEmitterBehavior.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAWwB0AAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T11:59:24.678Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "SimpleCurvyLaserPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\SimpleCurvyLaserPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T18:27:38.58Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Emitter.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Emitters\\Emitter.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Emitters\\Emitter.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Emitters\\Emitter.cs",
+              "RelativeToolTip": "BulletHellProject\\Emitters\\Emitter.cs",
+              "ViewState": "AgIAAIUAAAAAAAAAAAAkwJYAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:50:52.363Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "CircularWavesPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularWavesPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CircularWavesPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularWavesPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\CircularWavesPattern.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAAAAwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T15:52:37.57Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "IPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\IPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\IPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\IPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\IPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:54:22.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "TestSpriteSheetRegions.xml",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
+              "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
+              "RelativeToolTip": "BulletHellProject\\Content\\images\\TestSpriteSheetRegions.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-30T16:05:32.377Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "InputManager.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\InputManager.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Management\\InputManager.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Management\\InputManager.cs",
+              "RelativeToolTip": "BulletHellProject\\Management\\InputManager.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAowD4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T20:06:52.357Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BulletFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\BulletFactory.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Bullets\\BulletFactory.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Bullets\\BulletFactory.cs",
+              "RelativeToolTip": "BulletHellProject\\Bullets\\BulletFactory.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAYwGoAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-31T17:11:34.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "LaserFactory.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\LaserFactory.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Lasers\\LaserFactory.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Lasers\\LaserFactory.cs",
+              "RelativeToolTip": "BulletHellProject\\Lasers\\LaserFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAC0AAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-24T12:08:49.135Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "ProgressiveSpiralLaserPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\ProgressiveSpiralLaserPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-30T12:12:53.98Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "LaserSpriteSheetRegions.xml",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
+              "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
+              "RelativeToolTip": "BulletHellProject\\Content\\images\\LaserSpriteSheetRegions.xml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAswB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-24T12:01:48.861Z"
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 24,
+              "Title": "CircularRotatingWavesPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\CircularRotatingWavesPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAA1AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-01T16:56:42.013Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CrossLaserPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CrossLaserPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\CrossLaserPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\CrossLaserPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\CrossLaserPattern.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAAmwC0AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-29T14:21:39.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "SpiralPattern.cs",
+              "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SpiralPattern.cs",
+              "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\SpiralPattern.cs",
+              "ToolTip": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\SpiralPattern.cs",
+              "RelativeToolTip": "BulletHellProject\\Patterns\\SpiralPattern.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-10T15:12:38.568Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
               "Title": "TextureRegion.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Graphics\\TextureRegion.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Graphics\\TextureRegion.cs",
@@ -531,12 +531,11 @@
               "RelativeToolTip": "BulletHellProject\\Graphics\\TextureRegion.cs",
               "ViewState": "AgIAAFcAAAAAAAAAAAAUwGgAAAASAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T13:39:59.827Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-31T13:39:59.827Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 27,
+              "DocumentIndex": 28,
               "Title": "RandomBallPattern.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Patterns\\RandomBallPattern.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Patterns\\RandomBallPattern.cs",
@@ -544,12 +543,11 @@
               "RelativeToolTip": "BulletHellProject\\Patterns\\RandomBallPattern.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAsAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-10T15:12:35.353Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-05-10T15:12:35.353Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 28,
+              "DocumentIndex": 29,
               "Title": "IMoveEmitterBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\IMoveEmitterBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\IMoveEmitterBehavior.cs",
@@ -557,12 +555,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\IMoveEmitterBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwAoAAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:04:30.717Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:04:30.717Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 30,
+              "DocumentIndex": 31,
               "Title": "SlowThenVanishBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\SlowThenVanishBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\SlowThenVanishBehavior.cs",
@@ -570,12 +567,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\SlowThenVanishBehavior.cs",
               "ViewState": "AgIAAAMAAAAAAAAAAAAqwAoAAAAkAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T15:33:23.971Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-01T15:33:23.971Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
+              "DocumentIndex": 30,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Program.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Program.cs",
@@ -583,12 +579,11 @@
               "RelativeToolTip": "BulletHellProject\\Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-23T18:20:55.027Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-23T18:20:55.027Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
+              "DocumentIndex": 37,
               "Title": "SlowThenAccelerateBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\SlowThenAccelerateBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\SlowThenAccelerateBehavior.cs",
@@ -596,12 +591,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\SlowThenAccelerateBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T21:41:41.245Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-31T21:41:41.245Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
+              "DocumentIndex": 32,
               "Title": "CircularBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\CircularBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\CircularBehavior.cs",
@@ -609,12 +603,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\CircularBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAAqAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-01T17:01:40.513Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-02-01T17:01:40.513Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 33,
+              "DocumentIndex": 34,
               "Title": "ParametricEmitterBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ParametricEmitterBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\ParametricEmitterBehavior.cs",
@@ -622,12 +615,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\ParametricEmitterBehavior.cs",
               "ViewState": "AgIAAAYAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:03:58.844Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:03:58.844Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 32,
+              "DocumentIndex": 33,
               "Title": "ParametricCurves.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Curves\\ParametricCurves.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Curves\\ParametricCurves.cs",
@@ -635,12 +627,11 @@
               "RelativeToolTip": "BulletHellProject\\Curves\\ParametricCurves.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-30T11:14:32.637Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-30T11:14:32.637Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 36,
               "Title": "Timeline.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Time\\Timeline.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Time\\Timeline.cs",
@@ -648,12 +639,11 @@
               "RelativeToolTip": "BulletHellProject\\Time\\Timeline.cs",
               "ViewState": "AgIAAB8AAAAAAAAAAAAiwBUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-29T15:32:51.176Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-12-29T15:32:51.176Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 35,
               "Title": "IMoveBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\IMoveBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\IMoveBehavior.cs",
@@ -661,12 +651,11 @@
               "RelativeToolTip": "BulletHellProject\\Behaviors\\IMoveBehavior.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAqwA0AAAAUAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-01-31T21:40:00.323Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-01-31T21:40:00.323Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 37,
+              "DocumentIndex": 38,
               "Title": "RightCircularBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\RightCircularBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\RightCircularBehavior.cs",
@@ -678,7 +667,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 38,
+              "DocumentIndex": 39,
               "Title": "LeftCircularBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\LeftCircularBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\LeftCircularBehavior.cs",
@@ -690,7 +679,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 40,
               "Title": "SpriteSheetRegions.xml",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\images\\SpriteSheetRegions.xml",
               "RelativeDocumentMoniker": "BulletHellProject\\Content\\images\\SpriteSheetRegions.xml",
@@ -702,7 +691,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 41,
               "Title": "MonoGame.Content.Builder.Task.targets",
               "DocumentMoniker": "C:\\Users\\Anwender\\.nuget\\packages\\monogame.content.builder.task\\3.8.4.1\\build\\MonoGame.Content.Builder.Task.targets",
               "RelativeDocumentMoniker": "..\\..\\..\\..\\.nuget\\packages\\monogame.content.builder.task\\3.8.4.1\\build\\MonoGame.Content.Builder.Task.targets",
@@ -714,7 +703,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 42,
               "Title": ".mgcontent",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Content\\obj\\DesktopGL\\net10.0\\Content\\.mgcontent",
               "RelativeDocumentMoniker": "BulletHellProject\\Content\\obj\\DesktopGL\\net10.0\\Content\\.mgcontent",
@@ -726,7 +715,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 43,
               "Title": "ConstantBehavior.cs",
               "DocumentMoniker": "C:\\Users\\Anwender\\Documents\\Projets Git\\BulletHell\\BulletHellProject\\BulletHellProject\\Behaviors\\ConstantBehavior.cs",
               "RelativeDocumentMoniker": "BulletHellProject\\Behaviors\\ConstantBehavior.cs",

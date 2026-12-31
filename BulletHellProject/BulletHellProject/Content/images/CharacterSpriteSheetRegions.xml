@@ -3,8 +3,23 @@
 	<texture>images/characterSpriteSheet</texture>
 	<regions>
 		<region name="character_up_0" x="0" y="0" width="290" height="290"/>
+		<region name="character_up_1" x="289" y="0" width="290" height="290"/>
+		<region name="character_up_2" x="579" y="0" width="290" height="290"/>
+		<region name="character_up_3" x="869" y="0" width="290" height="290"/>
+		
 		<region name="character_left_0" x="0" y="290" width="290" height="290"/>
+		<region name="character_left_1" x="290" y="290" width="290" height="290"/>
+		<region name="character_left_2" x="580" y="290" width="290" height="290"/>
+		<region name="character_left_3" x="870" y="290" width="290" height="290"/>
+		
 		<region name="character_right_0" x="0" y="580" width="290" height="290"/>
+		<region name="character_right_1" x="290" y="580" width="290" height="290"/>
+		<region name="character_right_2" x="580" y="580" width="290" height="290"/>
+		<region name="character_right_3" x="870" y="580" width="290" height="290"/>
+		
 		<region name="character_down_0" x="0" y="0" width="290" height="290"/>
+		<region name="character_down_1" x="290" y="0" width="290" height="290"/>
+		<region name="character_down_2" x="580" y="0" width="290" height="290"/>
+		<region name="character_down_3" x="870" y="0" width="290" height="290"/>
 	</regions>
 </root>

@@ -30,6 +30,7 @@ namespace BulletHellProject.Lasers
         float Speed = 3000.0f;
         float MaxLength = 700.0f;
         float Scale = 1.0f;
+        public Rectangle Hitbox { get; internal set; }
 
         // Animation properties
         float FiringTime = 1.5f; // The laser will fire 1.5s after aiming
@@ -48,7 +49,7 @@ namespace BulletHellProject.Lasers
         Emitter ReferenceEmitter;
 
         // All the sprites for the states and parts of the laser
-        public List<List<Sprite>> laserSprites = new List<List<Sprite>>();
+        public List<List<Sprite>> laserSprites = new List<List<Sprite>>();       
 
         public Laser(TextureAtlas atlas, Color color, Vector2 position, float angle, float scale, float maxLength, float lifespan)
         {
